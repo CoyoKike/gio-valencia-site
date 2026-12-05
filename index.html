@@ -60,12 +60,12 @@
       <p class="hero-vote"><span>Vote</span></p>
       <h1 class="hero-title">Gio<br>Valencia</h1>
       <p class="hero-sub" data-i="office">Boston City Council &ndash; At Large</p>
-      <p class="hero-lede" data-i="heroLede">Community organizer, architect and urban planner. Gio is a strong supporter of <em>affordable housing and safe, walkable streets</em> for everyone in Boston.</p>
+      <p class="hero-lede" data-i="heroLede">Community organizer, architect and urban planner. Gio fights for <em>affordable housing and safe, walkable streets</em> for everyone in Boston.</p>
 
       <form class="join" id="heroForm" novalidate>
         <h2 class="join-h" data-i="joinH">Join Team Valencia</h2>
         <div class="join-fields">
-          <label><span data-i="fName">Name</span><input name="name" autocomplete="name"></label>
+          <label><span><b data-i="fName">Name</b> <i data-i="req">(required)</i></span><input name="name" autocomplete="name" required></label>
           <label><span><b data-i="fEmail">Email</b> <i data-i="req">(required)</i></span><input name="email" type="email" autocomplete="email" required></label>
         </div>
         <fieldset class="chips">
@@ -75,6 +75,7 @@
           <label><input type="checkbox" name="want" value="donate"><span data-i="wDon">Donate</span></label>
         </fieldset>
         <button class="btn btn-white" type="submit" data-i="countMe">Count me in</button>
+        <p class="form-err" hidden data-i="errName">Please enter your name.</p>
         <p class="form-err" hidden data-i="errEmail">Please enter a valid email.</p>
       </form>
     </div>
@@ -98,11 +99,11 @@
       </article>
       <article class="pillar">
         <div class="pillar-img"><img src="img/p/g-park.webp" alt="Gio talking with seniors at a neighborhood gathering" style="object-position:88% 50%" loading="lazy" decoding="async"></div>
-        <div class="pillar-txt"><h3 data-i="p3h">Parks and open space</h3><p data-i="p3p">Parks and wide sidewalks where kids can play and neighbors can walk, run and meet.</p></div>
+        <div class="pillar-txt"><h3 data-i="p3h">Open spaces where kids can play</h3><p data-i="p3p">A park within walking distance of every home, where neighbors can walk, run and connect.</p></div>
       </article>
       <article class="pillar">
         <div class="pillar-img"><img src="img/p/g-vigil.webp" alt="Gio with neighbors at a vigil for peace" style="object-position:22% 50%" loading="lazy" decoding="async"></div>
-        <div class="pillar-txt"><h3 data-i="p4h">Neighbors at the table</h3><p data-i="p4p">Residents plan their neighborhoods from the start, in the languages they speak.</p></div>
+        <div class="pillar-txt"><h3 data-i="p4h">Neighbors at the table</h3><p data-i="p4p">Residents plan their neighborhoods from day one, in the languages they already speak at home.</p></div>
       </article>
     </div>
   </section>
@@ -116,7 +117,7 @@
       </div>
     </div>
     <div class="voice-side">
-      <p class="voice-how" data-i="voiceP">What should a Boston city councilor spend their time and energy on? Pick up to three.</p>
+      <p class="voice-how" data-i="voiceP">What should Gio work on for you? Pick up to three.</p>
     <form class="survey" id="surveyForm" novalidate>
       <fieldset class="chips chips-blue">
         <legend class="sr" data-i="voiceLeg">Priorities</legend>
@@ -132,7 +133,7 @@
       </fieldset>
       <label class="field"><span data-i="sOther">Something else?</span><textarea name="other" rows="2"></textarea></label>
       <div class="two">
-        <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston / Brighton</option><option>Back Bay</option><option>Beacon Hill</option><option>Charlestown</option><option>Chinatown</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston</option><option>South End</option><option>West End</option><option>West Roxbury</option><option value="Other" data-i="other">Other</option></select></label>
+        <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston</option><option>Back Bay</option><option>Bay Village</option><option>Beacon Hill</option><option>Brighton</option><option>Charlestown</option><option>Chinatown / Leather District</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway / Kenmore</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston / Seaport</option><option>South End</option><option>West End</option><option>West Roxbury</option><option>Wharf District</option><option value="Not in Boston" data-i="notBos">I don't live in Boston</option></select></label>
         <label class="field"><span><b data-i="fEmail">Email</b> <i data-i="opt">(optional)</i></span><input name="email" type="email" autocomplete="email"></label>
       </div>
       <button class="btn btn-blue" type="submit" data-i="sSend">Send my answer</button>
@@ -158,12 +159,12 @@
     </div>
     <div class="about-copy">
       <p class="label mono" data-i="lbl4">02 / About Gio</p>
-      <h2 class="h2 about-h" data-i="aboutH">I listen first. <em>Then we build it together.</em></h2>
-      <p class="about-lede" data-i="about1">Gio came to Boston from Colombia in 2006. Since then he has spent his days with neighbors: listening, organizing and working together on what they care about.</p>
+      <h2 class="h2 about-h" data-i="aboutH">I listen first. <em>Then we build together.</em></h2>
+      <p class="about-lede" data-i="about1">Gio came to Boston from Colombia in 2006. Twenty years later, he is raising his family here and has gotten to know the city one neighborhood and one conversation at a time.</p>
       <ul class="facts">
-        <li class="rv"><figure class="fact-img"><img src="img/p/f-neighbor.webp" alt="Gio with neighbors in front of the We Are Family mural" style="object-position:30% 50%" loading="lazy" decoding="async"></figure><b data-i="f1">Neighbor</b><span data-i="f1s">Lives in West Roxbury. His kids go to Boston Public Schools.</span></li>
-        <li class="rv"><figure class="fact-img"><img src="img/p/f-organizer.webp" alt="Gio getting out the vote with JPNDC" style="object-position:35% 40%" loading="lazy" decoding="async"></figure><b data-i="f2">Organizer</b><span data-i="f2s">Knocks on doors and sits at kitchen tables to hear what people need.</span></li>
-        <li class="rv"><figure class="fact-img"><img src="img/p/f-planner.webp" alt="Gio speaking at the Boston Zoning Board of Appeal" style="object-position:50% 40%" loading="lazy" decoding="async"></figure><b data-i="f3">Planner</b><span data-i="f3s">Helps neighbors plan for homes they can afford and streets that work.</span></li>
+        <li class="rv"><figure class="fact-img"><img src="img/p/f-neighbor.webp" alt="Gio with neighbors in front of the We Are Family mural" style="object-position:30% 50%" loading="lazy" decoding="async"></figure><b data-i="f1">Neighbor</b><span data-i="f1s">Lives in West Roxbury, where his kids go to Boston Public Schools.</span></li>
+        <li class="rv"><figure class="fact-img"><img src="img/p/f-organizer.webp" alt="Gio getting out the vote with JPNDC" style="object-position:35% 40%" loading="lazy" decoding="async"></figure><b data-i="f2">Organizer</b><span data-i="f2s">Knocks on doors and sits at kitchen tables to hear what people need, then brings it to City Hall.</span></li>
+        <li class="rv"><figure class="fact-img"><img src="img/p/f-planner.webp" alt="Gio speaking at the Boston Zoning Board of Appeal" style="object-position:50% 40%" loading="lazy" decoding="async"></figure><b data-i="f3">Planner</b><span data-i="f3s">An architect and urban planner who helps neighbors shape the homes and streets in their own communities.</span></li>
       </ul>
     </div>
   </section>
@@ -174,7 +175,7 @@
     <div>
       <p class="label mono" data-i="lbl5">03 / Spread the word</p>
       <h2 class="h2" data-i="shareH">Tell a <em>friend.</em></h2>
-      <p class="lede" data-i="shareP">Send Gio's campaign to people who care about Boston. We write the email, you press send.</p>
+      <p class="lede" data-i="shareP">Share Gio's campaign with people who care about Boston. We write the email, you press send.</p>
     </div>
     <form class="share-form" id="shareForm" novalidate>
       <label class="field"><span data-i="yName">Your name</span><input name="from" autocomplete="name"></label>
@@ -191,7 +192,7 @@
   <section class="give" id="give">
     <div>
       <h2 class="h2" data-i="giveH">Chip in for <em>Boston.</em></h2>
-      <p class="lede" data-i="giveP">Grassroots gifts keep this campaign about neighbors, not big donors.</p>
+      <p class="lede" data-i="giveP">This campaign runs on neighbors. Whether you give $25 or the $1,000 max, every gift goes toward knocking on doors and hearing what Boston needs.</p>
     </div>
     <div class="give-box">
       <div class="amounts"><button type="button" data-amt="25">$25</button><button type="button" data-amt="50">$50</button><button type="button" data-amt="75">$75</button><button type="button" data-amt="100">$100</button><button type="button" data-amt="250">$250</button><button type="button" class="amt-other" data-amt="" data-i="other">Other</button></div>
@@ -242,7 +243,7 @@
     <h2 id="nH" class="modal-h" data-i="w1h">Join our newsletter</h2>
     <form class="mform" data-kind="news" novalidate>
       <label class="field"><span><b data-i="fEmail">Email</b> <i data-i="req">(required)</i></span><input name="email" type="email" autocomplete="email" required></label>
-      <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston / Brighton</option><option>Back Bay</option><option>Beacon Hill</option><option>Charlestown</option><option>Chinatown</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston</option><option>South End</option><option>West End</option><option>West Roxbury</option><option value="Other" data-i="other">Other</option></select></label>
+      <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston</option><option>Back Bay</option><option>Bay Village</option><option>Beacon Hill</option><option>Brighton</option><option>Charlestown</option><option>Chinatown / Leather District</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway / Kenmore</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston / Seaport</option><option>South End</option><option>West End</option><option>West Roxbury</option><option>Wharf District</option><option value="Not in Boston" data-i="notBos">I don't live in Boston</option></select></label>
       <button class="btn btn-blue" type="submit" data-i="w1b">Sign up</button>
       <p class="form-err" hidden data-i="errEmail">Please enter a valid email.</p>
     </form>
@@ -254,22 +255,26 @@
   <div class="modal-box">
     <button class="x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></svg></button>
     <h2 id="vH" class="modal-h" data-i="volH">Volunteer with Gio</h2>
+    <p class="modal-p" data-i="volP">Volunteer for an hour or for the entire campaign. Every minute makes an impact.</p>
     <form class="mform" data-kind="volunteer" novalidate>
       <div class="two">
-        <label class="field"><span data-i="fName">Name</span><input name="name" autocomplete="name"></label>
+        <label class="field"><span><b data-i="fName">Name</b> <i data-i="req">(required)</i></span><input name="name" autocomplete="name" required></label>
         <label class="field"><span><b data-i="fEmail">Email</b> <i data-i="req">(required)</i></span><input name="email" type="email" autocomplete="email" required></label>
         <label class="field"><span><b data-i="fPhone">Phone</b> <i data-i="opt">(optional)</i></span><input name="phone" type="tel" autocomplete="tel"></label>
-        <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston / Brighton</option><option>Back Bay</option><option>Beacon Hill</option><option>Charlestown</option><option>Chinatown</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston</option><option>South End</option><option>West End</option><option>West Roxbury</option><option value="Other" data-i="other">Other</option></select></label>
+        <label class="field"><span data-i="fHood">Neighborhood</span><select name="hood"><option value="" data-i="pick">Choose one</option><option>Allston</option><option>Back Bay</option><option>Bay Village</option><option>Beacon Hill</option><option>Brighton</option><option>Charlestown</option><option>Chinatown / Leather District</option><option>Dorchester</option><option>Downtown</option><option>East Boston</option><option>Fenway / Kenmore</option><option>Hyde Park</option><option>Jamaica Plain</option><option>Mattapan</option><option>Mission Hill</option><option>North End</option><option>Roslindale</option><option>Roxbury</option><option>South Boston / Seaport</option><option>South End</option><option>West End</option><option>West Roxbury</option><option>Wharf District</option><option value="Not in Boston" data-i="notBos">I don't live in Boston</option></select></label>
       </div>
       <fieldset class="chips chips-blue">
-        <legend data-i="iCan">I can</legend>
+        <legend data-i="iCan">I can help</legend>
         <label><input type="checkbox" name="can" value="doors"><span data-i="c1">Knock on doors</span></label>
         <label><input type="checkbox" name="can" value="calls"><span data-i="c2">Make calls</span></label>
         <label><input type="checkbox" name="can" value="party"><span data-i="c3">Host a house party</span></label>
         <label><input type="checkbox" name="can" value="sign"><span data-i="c4">Put up a yard sign</span></label>
         <label><input type="checkbox" name="can" value="translate"><span data-i="c5">Help translate</span></label>
+        <label><input type="checkbox" name="can" value="table"><span data-i="vTable">Table at community events</span></label>
+        <label><input type="checkbox" name="can" value="other"><span data-i="vElse">Something else</span></label>
       </fieldset>
       <button class="btn btn-blue" type="submit" data-i="countMe">Count me in</button>
+      <p class="form-err" hidden data-i="errName">Please enter your name.</p>
       <p class="form-err" hidden data-i="errEmail">Please enter a valid email.</p>
     </form>
   </div>

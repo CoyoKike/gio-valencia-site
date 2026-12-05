@@ -157,11 +157,12 @@ function collect(f){
   });
   return d;
 }
-function err(f, on){ var p = $('.form-err', f); if (p) p.hidden = !on; }
+function err(f, on, k){ $$('.form-err', f).forEach(function(p, n){ p.hidden = !on || (k ? p.dataset.i !== k : n > 0); }); }
 
 $('#heroForm').addEventListener('submit', function(e){
   e.preventDefault(); var f = e.target;
-  if (!okEmail(f.email.value)) { err(f, true); f.email.focus(); return; }
+  if (!f.name.value.trim()) { err(f, true, 'errName'); f.name.focus(); return; }
+  if (!okEmail(f.email.value)) { err(f, true, 'errEmail'); f.email.focus(); return; }
   var d = collect(f); err(f, false); send('join', d);
   var wantsGive = f.querySelector('input[value=donate]').checked;
   var wantsVol = f.querySelector('input[value=volunteer]').checked;
@@ -173,7 +174,8 @@ $('#heroForm').addEventListener('submit', function(e){
 $$('.mform').forEach(function(f){
   f.addEventListener('submit', function(e){
     e.preventDefault();
-    if (!okEmail(f.email.value)) { err(f, true); f.email.focus(); return; }
+    if (f.name && f.name.value !== undefined && f.name.required && !f.name.value.trim()) { err(f, true, 'errName'); f.name.focus(); return; }
+    if (!okEmail(f.email.value)) { err(f, true, 'errEmail'); f.email.focus(); return; }
     err(f, false); send(f.dataset.kind, collect(f)); f.reset(); show('thanks');
   });
 });
