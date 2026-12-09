@@ -1,0 +1,52 @@
+/* Meet Gio (bio.html): uses site.css tokens; photos alternate with short chapters */
+.bio-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:88vh;min-height:88svh;padding-top:var(--head);background:var(--blue);color:#fff;overflow:hidden}
+.bio-hero figure{position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,86% 100%,0 100%);background:#222}
+.bio-hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.bio-hero-txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vh,90px) var(--g) clamp(40px,7vh,90px) clamp(8px,3vw,48px)}
+.bio-hero .label{color:#fff;opacity:.85}
+.bio-h1{font-family:var(--disp);font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(56px,8.4vw,140px);line-height:.88;letter-spacing:-.005em}
+.bio-h1 em{color:#fff;font-size:1.02em}
+.bio-lede{margin-top:26px;max-width:36ch;font-size:clamp(20px,1.7vw,25px);line-height:1.5;color:rgba(255,255,255,.92)}
+
+.chap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center;padding:clamp(70px,11vh,140px) var(--g)}
+.chap.flip{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.chap.flip .chap-img{order:2}
+.chap.tint{background:var(--paper)}
+.chap-img{position:relative}
+.chap-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.chap-img.sq img{aspect-ratio:1/1}
+.chap-img::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--blue);z-index:-1}
+.chap-img{z-index:0}
+.chap-img figcaption{margin-top:12px;font-size:15px;color:var(--stone);font-style:italic}
+.chap-txt .h2{font-size:clamp(38px,4.6vw,78px)}
+.chap-txt p{margin-top:22px;max-width:44ch;font-size:clamp(19px,1.4vw,21px);color:#3a4561}
+.chap-txt p+p{margin-top:16px}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+
+.bio-band{position:relative;min-height:80vh;min-height:80svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.bio-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+.bio-band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,27,69,0) 35%,rgba(13,27,69,.75));z-index:1}
+.bio-band blockquote{position:relative;z-index:2;margin:0;padding:0 var(--g) clamp(40px,8vh,90px)}
+.bio-band blockquote p{font-family:var(--disp);font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(40px,6vw,96px);line-height:.92;max-width:14ch}
+.bio-band blockquote p em{color:#fff}
+.bio-band cite{display:block;margin-top:14px;font-style:normal}
+
+.bio-cta{padding:clamp(80px,12vh,150px) var(--g);text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px}
+.bio-cta .h2 em{display:inline}
+.bio-cta-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+.bio-back{display:inline-flex;gap:8px;align-items:center;margin-top:28px;font-family:var(--disp);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.5);padding-bottom:3px;align-self:flex-start}
+.bio-back:hover{border-color:#fff}
+
+@media (max-width:900px){
+  .bio-hero{grid-template-columns:1fr;min-height:0}
+  .bio-hero figure{clip-path:none;aspect-ratio:4/5;max-height:72vh}
+  .bio-hero-txt{padding:40px var(--g) 56px}
+  .chap,.chap.flip{grid-template-columns:1fr;padding-top:64px;padding-bottom:64px}
+  .chap.flip .chap-img{order:0}
+  .chap-img::after{inset:10px -10px -10px 10px}
+  .chap-img{margin-right:10px}
+  .bio-band{min-height:62vh}
+}

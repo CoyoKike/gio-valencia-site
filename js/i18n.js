@@ -4,6 +4,16 @@
 'use strict';
 var L = {
 es: {
+  bLbl:'Conoce a Gio', bH1:'Gio<br><em>Valencia</em>',
+  bLede:'Vecino, organizador, arquitecto y urbanista. Gio llegó a Boston desde Colombia en 2006 y lleva veinte años conociendo esta ciudad, un vecindario y una conversación a la vez.',
+  bC1cap:'Con su familia en Colombia.', bC1l:'01 / De dónde viene', bC1h:'Raíces en <em>Colombia.</em>',
+  bC1p1:'Gio llegó a Boston desde Colombia en 2006, y su familia allá sigue siendo una parte importante de su vida.',
+  bC2cap:'Gio y su familia.', bC2l:'02 / Hogar', bC2h:'Criando una familia <em>en Boston.</em>',
+  bC2p1:'Gio vive en West Roxbury, donde sus hijos van a las Escuelas Públicas de Boston.', bC2p2:'Veinte años después, Boston es su hogar.',
+  bC3l:'03 / Su trabajo', bC3h:'Arquitecto, urbanista, <em>organizador.</em>',
+  bC3p1:'Como arquitecto y urbanista, Gio ayuda a los vecinos a darle forma a las viviendas y calles de sus propias comunidades. Como organizador, toca puertas y se sienta en la mesa de la cocina para escuchar lo que la gente necesita, y luego lo lleva a la Alcaldía.',
+  bC3p2:'Lucha por vivienda asequible, calles seguras y caminables, parques cerca de cada hogar y un lugar real en la mesa para los residentes, en los idiomas que hablan en casa.',
+  bCtaH:'Únete al <em>equipo Valencia.</em>', bMore:'Lee la historia de Gio',
   skip:'Ir al contenido', nav1:'Participa', nav2:'Lo que Gio defiende', nav3:'Tu voz', nav4:'Sobre Gio', langLabel:'Idioma', donate:'Donar',
   office:'Concejo Municipal de Boston &ndash; At Large',
   heroLede:'Organizador comunitario, arquitecto y urbanista. Gio lucha por <em>vivienda asequible y calles seguras y caminables</em> para todos en Boston.',

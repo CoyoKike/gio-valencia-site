@@ -346,3 +346,5 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .about{padding-bottom:clamp(40px,6vh,70px)}
 @media (min-width:901px){.gallery{padding-top:0}}
 @media (max-width:900px){.gal{scroll-padding-left:var(--g)}}
+
+.about-more{margin-top:28px}
