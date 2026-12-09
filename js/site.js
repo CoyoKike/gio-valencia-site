@@ -289,8 +289,16 @@ if (reduce) { setTimeout(lift, 600); } else {
     .to(cursor, { opacity: 0, scale: 0, duration: 0.3 }, DRAW + 0.3);
   groups.forEach(function(g, gi){
     var shapes = $$('[pathLength]', g);
-    var slow = g.classList.contains('orange-line');   /* the Orange Line train draws a little slower */
-    tl.to(shapes, { strokeDashoffset: 0, duration: slow ? 1.2 : 0.7, stagger: (slow ? 0.8 : 0.4) / shapes.length, ease: 'power1.inOut' }, T0 + gi * STEP);
+    if (g.classList.contains('orange-line')) {
+      /* the Orange Line: the track draws, then the train rolls in from the left along it */
+      var track = shapes[0], train = shapes.slice(1), at = T0 + gi * STEP;
+      tl.to(track, { strokeDashoffset: 0, duration: 0.7, ease: 'power1.inOut' }, at)
+        .set(train, { strokeDashoffset: 0, x: -220, opacity: 0 }, at)
+        .to(train, { opacity: 1, duration: 0.4, ease: 'none' }, at + 0.2)
+        .to(train, { x: 0, duration: 2.4, ease: 'power2.out' }, at + 0.2);
+      return;
+    }
+    tl.to(shapes, { strokeDashoffset: 0, duration: 0.7, stagger: 0.4 / shapes.length, ease: 'power1.inOut' }, T0 + gi * STEP);
   });
 }
 /* the loader can be skipped with a click or a key */
