@@ -260,9 +260,10 @@ var heroImg = $('.hero-photo img');
 function ready(){ return heroImg.complete && (!document.fonts || document.fonts.status === 'loaded'); }
 
 if (reduce) { setTimeout(lift, 600); } else {
-  var groups = gsap.utils.toArray('#signArt .la').sort(function(a, b){ return a.dataset.o - b.dataset.o; });
-  var ground = groups.shift(), art = $('#signArt svg'), cursor = $('#signCursor');
-  var T0 = 1.6, STEP = 0.2, DRAW = T0 + groups.length * STEP;
+  // zoomed in on Cathy's city while the Orange Line rides through it; then zoom out, the riding
+  // train fades and the train in the lower part of the banner appears. Transforms only, so it stays smooth.
+  var city = $('#signArt .banner-art'), inner = $('#signArt .art-inner'), ride = $('#signArt .ride-train'), lower = $('#signArt .bottom-train'), wrap = $('#signArt');
+  var T0 = 1.5, RIDE = 5.2, S = innerWidth <= 700 ? 5 : 2.4;
   var tl = gsap.timeline({ delay: 0.2, onComplete: function wait(){ if (ready()) setTimeout(lift, 400); else setTimeout(wait, 150); } });
   tl.fromTo(sign, { y: 50, opacity: 0, rotateX: 8, transformPerspective: 1200 }, { y: 0, opacity: 1, rotateX: 0, duration: 1.1, ease: 'expo.out' })
     .to('.f1 rect', { strokeDashoffset: 0, duration: 1.1, ease: 'power2.inOut' }, 0.2)
@@ -270,36 +271,31 @@ if (reduce) { setTimeout(lift, 600); } else {
     .fromTo('.sign-vote', { opacity: 1, clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 0.45, ease: 'power2.inOut' }, 0.6)
     .fromTo('.sign-name', { opacity: 1, clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 0.9, ease: 'power3.inOut' }, 0.8)
     .fromTo('.sign-sub', { y: 16, opacity: 0, letterSpacing: '.2em' }, { y: 0, opacity: 1, letterSpacing: '.05em', duration: 0.8, ease: 'power3.out' }, 1.3);
-  var gl = $('[pathLength]', ground), pen = { t: 0 };
-  var phone = innerWidth <= 700, S = 2.4, wrap = $('#signArt'), baseW, baseH;
-  if (phone) {
-    baseW = wrap.clientWidth; baseH = art.getBoundingClientRect().height;
-    wrap.style.overflow = 'hidden'; wrap.style.height = baseH * S + 'px';
-    gsap.set(art, { scale: S, transformOrigin: '0 0', x: 0 });
-    tl.to(wrap, { height: baseH, duration: 1.1, ease: 'power3.inOut' }, DRAW + 0.1)
-      .to(art, { scale: 1, x: 0, duration: 1.1, ease: 'power3.inOut' }, DRAW + 0.1);
+  var W = wrap.clientWidth, H = inner.getBoundingClientRect().height, rw = ride.getBoundingClientRect().width || W * 0.14925;
+  wrap.style.overflow = 'hidden'; wrap.style.height = Math.min(H * S, innerHeight * 0.42) + 'px';
+  var view = parseFloat(wrap.style.height), yShift = -(H * S - view) * 0.55;   // keep the ground line in view
+  gsap.set(inner, { scale: S, x: 0, y: yShift });
+  gsap.set(ride, { x: -rw }); city.style.clipPath = 'inset(0 100% 0 0)';
+  var pos = { t: 0 };
+  function follow(){
+    var tx = -rw + pos.t * (W + rw);                       // train position along the city (unzoomed px)
+    gsap.set(ride, { x: tx });
+    city.style.clipPath = 'inset(0 ' + Math.max(0, 100 - (tx + rw) / W * 100) + '% 0 0)';   // the city appears as the train goes by
+    var cx = (tx + rw * 0.6) * S;                          // keep the train a little right of center
+    gsap.set(inner, { x: Math.max(W - W * S, Math.min(0, W * 0.45 - cx)) });
   }
-  function placePen(){
-    if (phone) { var pl = (20 + 1600 * pen.t) * (baseW / 1640) * S; gsap.set(art, { x: Math.max(baseW - baseW * S, Math.min(0, baseW / 2 - pl)) }); }
-    var sr = sign.getBoundingClientRect(), ar = art.getBoundingClientRect(), k = ar.width / 1640;
-    gsap.set(cursor, { left: ar.left - sr.left + (20 + 1600 * pen.t) * k, top: ar.top - sr.top + 330 * k });
+  tl.to(pos, { t: 1, duration: RIDE, ease: 'power1.inOut', onUpdate: follow }, T0)
+    .set(city, { clipPath: 'inset(0 0% 0 0)' }, T0 + RIDE)
+    .to(ride, { opacity: 0, duration: 0.6, ease: 'power1.out' }, T0 + RIDE - 0.5)
+    .to(lower, { opacity: 1, duration: 0.6, ease: 'power1.out' }, T0 + RIDE + 0.5);
+  if (innerWidth <= 700) {   // phones: the full banner is too thin, so it ends on a piece of it (neighborhoods to the Pru, with the train)
+    var P = 2400 / 1078;
+    tl.to(wrap, { height: H * P, duration: 1.2, ease: 'power3.inOut' }, T0 + RIDE - 0.3)
+      .to(inner, { scale: P, x: 0, y: 0, duration: 1.2, ease: 'power3.inOut' }, T0 + RIDE - 0.3);
+  } else {
+    tl.to(wrap, { height: H, duration: 1.2, ease: 'power3.inOut' }, T0 + RIDE - 0.3)
+      .to(inner, { scale: 1, x: 0, y: 0, duration: 1.2, ease: 'power3.inOut' }, T0 + RIDE - 0.3);
   }
-  tl.set(cursor, { opacity: 1 }, T0 - 0.2)
-    .to(pen, { t: 1, duration: DRAW - T0 + 0.4, ease: 'none', onUpdate: function(){ placePen(); gl.style.strokeDashoffset = 1 - pen.t; } }, T0 - 0.2)
-    .to(cursor, { opacity: 0, scale: 0, duration: 0.3 }, DRAW + 0.3);
-  groups.forEach(function(g, gi){
-    var shapes = $$('[pathLength]', g);
-    if (g.classList.contains('orange-line')) {
-      /* the Orange Line: the track draws, then the train rolls in from the left along it */
-      var track = shapes[0], train = shapes.slice(1), at = T0 + gi * STEP;
-      tl.to(track, { strokeDashoffset: 0, duration: 0.7, ease: 'power1.inOut' }, at)
-        .set(train, { strokeDashoffset: 0, x: -220, opacity: 0 }, at)
-        .to(train, { opacity: 1, duration: 0.4, ease: 'none' }, at + 0.2)
-        .to(train, { x: 0, duration: 2.4, ease: 'power2.out' }, at + 0.2);
-      return;
-    }
-    tl.to(shapes, { strokeDashoffset: 0, duration: 0.7, stagger: 0.4 / shapes.length, ease: 'power1.inOut' }, T0 + gi * STEP);
-  });
 }
 /* the loader can be skipped with a click or a key */
 loader.addEventListener('click', function(){ if (tl && tl.isActive()) tl.progress(1); });
