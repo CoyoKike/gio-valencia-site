@@ -289,7 +289,8 @@ if (reduce) { setTimeout(lift, 600); } else {
     .to(cursor, { opacity: 0, scale: 0, duration: 0.3 }, DRAW + 0.3);
   groups.forEach(function(g, gi){
     var shapes = $$('[pathLength]', g);
-    tl.to(shapes, { strokeDashoffset: 0, duration: 0.7, stagger: 0.4 / shapes.length, ease: 'power1.inOut' }, T0 + gi * STEP);
+    var slow = g.classList.contains('orange-line');   /* the Orange Line train draws a little slower */
+    tl.to(shapes, { strokeDashoffset: 0, duration: slow ? 1.2 : 0.7, stagger: (slow ? 0.8 : 0.4) / shapes.length, ease: 'power1.inOut' }, T0 + gi * STEP);
   });
 }
 /* the loader can be skipped with a click or a key */
