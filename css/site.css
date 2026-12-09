@@ -367,3 +367,10 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 #signArt{position:relative}
 .phone-final{position:absolute;left:0;top:0;width:100%;height:auto;opacity:0;pointer-events:none}
 @media (min-width:701px){.phone-final{display:none}}
+
+/* footer: Cathy's banner across the full width */
+.foot-banner{margin:22px calc(var(--g) * -1) 18px;overflow:hidden}
+.fb-inner{position:relative}
+.fb-inner img{display:block;width:100%;height:auto}
+.fb-inner .fb-train{position:absolute;left:4.5417%;top:76.632%;width:24.875%}
+@media (max-width:700px){.fb-inner{width:180%;margin-left:-4%}}
