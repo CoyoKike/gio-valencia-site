@@ -13,11 +13,11 @@ es: {
   bC3l:'Su trabajo', bC3h:'Arquitecto, urbanista, <em>organizador.</em>',
   bC3p1:'Como arquitecto y urbanista, Gio ayuda a los vecinos a darle forma a las viviendas y calles de sus propias comunidades. Como organizador, toca puertas y se sienta en la mesa de la cocina para escuchar lo que la gente necesita, y luego lo lleva a la Alcaldía.',
   bC3p2:'Lucha por vivienda asequible, calles seguras y caminables, parques cerca de cada hogar y un lugar real en la mesa para los residentes, en los idiomas que hablan en casa.',
-  bCtaH:'Únete al <em>equipo Valencia.</em>', bMore:'Lee la historia de Gio',
+  bCtaH:'Únete al <em>equipo Gio.</em>', bMore:'Lee la historia de Gio',
   skip:'Ir al contenido', nav1:'Participa', nav2:'Lo que Gio defiende', nav3:'Tu voz', nav4:'Sobre Gio', langLabel:'Idioma', donate:'Donar',
   office:'Concejo Municipal de Boston &ndash; At Large',
   heroLede:'Organizador comunitario, arquitecto y urbanista. Gio lucha por <em>vivienda asequible y calles seguras y caminables</em> para todos en Boston.',
-  joinH:'Únete al equipo Valencia', fName:'Nombre', fEmail:'Correo electrónico', req:'(obligatorio)', opt:'(opcional)', iWant:'Quiero',
+  joinH:'Únete al equipo Gio', fName:'Nombre', fEmail:'Correo electrónico', req:'(obligatorio)', opt:'(opcional)', iWant:'Quiero',
   wNews:'Recibir el boletín', wVol:'Ser voluntario', wDon:'Donar', countMe:'Cuenta conmigo', errEmail:'Escribe un correo electrónico válido.',
   waysH:'Tres formas de <em>ayudar.</em>',
   w1h:'Únete a nuestro boletín', w1p:'Noticias breves de la campaña, eventos cerca de ti y cómo votar.', w1b:'Suscribirme',
@@ -52,13 +52,13 @@ es: {
   mailSubj:'Conoce a Gio Valencia para el Concejo Municipal de Boston',
   mailHi:'¡Hola! {name} cree que deberías conocer a Gio Valencia, candidato At-Large al Concejo Municipal de Boston.',
   mailHi2:'¡Hola! Conoce a Gio Valencia, candidato At-Large al Concejo Municipal de Boston.',
-  vTable:'Atender una mesa en eventos comunitarios', vElse:'Otra cosa', volP:'Sé voluntario por una hora o por toda la campaña. Cada minuto cuenta.', notBos:'No vivo en Boston', errName:'Escribe tu nombre.'
+  vSig:'Recoger firmas', vTable:'Atender una mesa en eventos comunitarios', vElse:'Otra cosa', volP:'Sé voluntario por una hora o por toda la campaña. Cada minuto cuenta.', notBos:'No vivo en Boston', errName:'Escribe tu nombre.'
 },
 ht: {
   skip:'Ale nan kontni an', nav1:'Patisipe', nav2:'Sa Gio kanpe pou li', nav3:'Vwa w', nav4:'Konsènan Gio', langLabel:'Lang', donate:'Bay don',
   office:'Konsèy Vil Boston &ndash; At Large',
   heroLede:'Òganizatè kominotè, achitèk ak planifikatè vil. Gio goumen pou <em>lojman abòdab ak lari ki an sekirite pou moun mache</em> pou tout moun nan Boston.',
-  joinH:'Antre nan ekip Valencia', fName:'Non', fEmail:'Imèl', req:'(obligatwa)', opt:'(si w vle)', iWant:'Mwen vle',
+  joinH:'Antre nan ekip Gio', fName:'Non', fEmail:'Imèl', req:'(obligatwa)', opt:'(si w vle)', iWant:'Mwen vle',
   wNews:'Resevwa bilten an', wVol:'Fè volontè', wDon:'Bay don', countMe:'Konte sou mwen', errEmail:'Tanpri mete yon imèl ki valab.',
   waysH:'Twa fason pou <em>ede.</em>',
   w1h:'Antre nan bilten nou an', w1p:'Ti nouvèl sou kanpay la, evènman toupre w ak kijan pou vote.', w1b:'Enskri',
@@ -93,13 +93,13 @@ ht: {
   mailSubj:'Gade Gio Valencia pou Konsèy Vil Boston',
   mailHi:'Bonjou! {name} panse ou ta dwe gade Gio Valencia, kandida At-Large pou Konsèy Vil Boston.',
   mailHi2:'Bonjou! Gade Gio Valencia, kandida At-Large pou Konsèy Vil Boston.',
-  vTable:'Kenbe yon tab nan evènman kominotè', vElse:'Yon lòt bagay', volP:'Fè volontè pou inèdtan oswa pou tout kanpay la. Chak minit konte.', notBos:'Mwen pa rete Boston', errName:'Tanpri mete non ou.'
+  vSig:'Ranmase siyati', vTable:'Kenbe yon tab nan evènman kominotè', vElse:'Yon lòt bagay', volP:'Fè volontè pou inèdtan oswa pou tout kanpay la. Chak minit konte.', notBos:'Mwen pa rete Boston', errName:'Tanpri mete non ou.'
 },
 pt: {
   skip:'Ir para o conteúdo', nav1:'Participe', nav2:'O que Gio defende', nav3:'Sua voz', nav4:'Sobre Gio', langLabel:'Idioma', donate:'Doar',
   office:'Câmara Municipal de Boston &ndash; At Large',
   heroLede:'Organizador comunitário, arquiteto e urbanista. Gio luta por <em>moradia acessível e ruas seguras e caminháveis</em> para todos em Boston.',
-  joinH:'Entre para o time Valencia', fName:'Nome', fEmail:'E-mail', req:'(obrigatório)', opt:'(opcional)', iWant:'Eu quero',
+  joinH:'Entre para o time Gio', fName:'Nome', fEmail:'E-mail', req:'(obrigatório)', opt:'(opcional)', iWant:'Eu quero',
   wNews:'Receber a newsletter', wVol:'Ser voluntário', wDon:'Doar', countMe:'Pode contar comigo', errEmail:'Digite um e-mail válido.',
   waysH:'Três formas de <em>ajudar.</em>',
   w1h:'Assine nossa newsletter', w1p:'Notícias curtas da campanha, eventos perto de você e como votar.', w1b:'Assinar',
@@ -134,13 +134,13 @@ pt: {
   mailSubj:'Conheça Gio Valencia para a Câmara Municipal de Boston',
   mailHi:'Olá! {name} acha que você deveria conhecer Gio Valencia, candidato At-Large à Câmara Municipal de Boston.',
   mailHi2:'Olá! Conheça Gio Valencia, candidato At-Large à Câmara Municipal de Boston.',
-  vTable:'Ficar numa mesa em eventos comunitários', vElse:'Outra coisa', volP:'Seja voluntário por uma hora ou pela campanha inteira. Cada minuto faz diferença.', notBos:'Não moro em Boston', errName:'Digite seu nome.'
+  vSig:'Coletar assinaturas', vTable:'Ficar numa mesa em eventos comunitários', vElse:'Outra coisa', volP:'Seja voluntário por uma hora ou pela campanha inteira. Cada minuto faz diferença.', notBos:'Não moro em Boston', errName:'Digite seu nome.'
 },
 zh: {
   skip:'跳到內容', nav1:'參與', nav2:'Gio 的主張', nav3:'你的聲音', nav4:'關於 Gio', langLabel:'語言', donate:'捐款',
   office:'波士頓市議會 &ndash; 全市議員',
   heroLede:'社區組織者、建築師和城市規劃師。Gio 為<em>可負擔住房，以及安全、適合步行的街道</em>而奮鬥，讓波士頓的每個人受惠。',
-  joinH:'加入 Valencia 團隊', fName:'姓名', fEmail:'電郵', req:'（必填）', opt:'（選填）', iWant:'我想',
+  joinH:'加入 Gio 團隊', fName:'姓名', fEmail:'電郵', req:'（必填）', opt:'（選填）', iWant:'我想',
   wNews:'收到電子報', wVol:'當義工', wDon:'捐款', countMe:'算我一份', errEmail:'請輸入有效的電郵。',
   waysH:'三種<em>幫忙</em>的方式',
   w1h:'訂閱電子報', w1p:'競選簡訊、你附近的活動和投票資訊。', w1b:'訂閱',
@@ -175,13 +175,13 @@ zh: {
   mailSubj:'認識波士頓市議會候選人 Gio Valencia',
   mailHi:'你好！{name} 覺得你應該認識 Gio Valencia，波士頓市議會全市議員候選人。',
   mailHi2:'你好！認識一下 Gio Valencia，波士頓市議會全市議員候選人。',
-  vTable:'在社區活動擺攤', vElse:'其他', volP:'當一小時義工，或整個競選期間都參與。每一分鐘都有影響。', notBos:'我不住在波士頓', errName:'請輸入你的名字。'
+  vSig:'收集簽名', vTable:'在社區活動擺攤', vElse:'其他', volP:'當一小時義工，或整個競選期間都參與。每一分鐘都有影響。', notBos:'我不住在波士頓', errName:'請輸入你的名字。'
 },
 vi: {
   skip:'Đến nội dung', nav1:'Tham gia', nav2:'Lập trường của Gio', nav3:'Tiếng nói của bạn', nav4:'Về Gio', langLabel:'Ngôn ngữ', donate:'Quyên góp',
   office:'Hội đồng Thành phố Boston &ndash; At Large',
   heroLede:'Người tổ chức cộng đồng, kiến trúc sư và nhà quy hoạch đô thị. Gio đấu tranh cho <em>nhà ở vừa túi tiền và đường phố an toàn, dễ đi bộ</em> cho mọi người tại Boston.',
-  joinH:'Tham gia đội Valencia', fName:'Tên', fEmail:'Email', req:'(bắt buộc)', opt:'(không bắt buộc)', iWant:'Tôi muốn',
+  joinH:'Tham gia đội Gio', fName:'Tên', fEmail:'Email', req:'(bắt buộc)', opt:'(không bắt buộc)', iWant:'Tôi muốn',
   wNews:'Nhận bản tin', wVol:'Làm tình nguyện', wDon:'Quyên góp', countMe:'Tôi tham gia', errEmail:'Vui lòng nhập email hợp lệ.',
   waysH:'Ba cách để <em>giúp đỡ.</em>',
   w1h:'Đăng ký bản tin', w1p:'Tin ngắn về chiến dịch, sự kiện gần bạn và cách đi bầu.', w1b:'Đăng ký',
@@ -216,13 +216,13 @@ vi: {
   mailSubj:'Tìm hiểu Gio Valencia, ứng cử viên Hội đồng Thành phố Boston',
   mailHi:'Chào bạn! {name} nghĩ bạn nên tìm hiểu Gio Valencia, ứng cử viên At-Large vào Hội đồng Thành phố Boston.',
   mailHi2:'Chào bạn! Hãy tìm hiểu Gio Valencia, ứng cử viên At-Large vào Hội đồng Thành phố Boston.',
-  vTable:'Trực bàn tại các sự kiện cộng đồng', vElse:'Việc khác', volP:'Tình nguyện một giờ hay suốt chiến dịch. Mỗi phút đều tạo nên khác biệt.', notBos:'Tôi không sống ở Boston', errName:'Vui lòng nhập tên của bạn.'
+  vSig:'Thu thập chữ ký', vTable:'Trực bàn tại các sự kiện cộng đồng', vElse:'Việc khác', volP:'Tình nguyện một giờ hay suốt chiến dịch. Mỗi phút đều tạo nên khác biệt.', notBos:'Tôi không sống ở Boston', errName:'Vui lòng nhập tên của bạn.'
 },
 ru: {
   skip:'К содержанию', nav1:'Участвовать', nav2:'Позиция Gio', nav3:'Ваш голос', nav4:'О Gio', langLabel:'Язык', donate:'Пожертвовать',
   office:'Городской совет Бостона &ndash; At Large',
   heroLede:'Общественный организатор, архитектор и градостроитель. Gio борется за <em>доступное жильё и безопасные, удобные для пешеходов улицы</em> для всех жителей Бостона.',
-  joinH:'Присоединяйтесь к команде Valencia', fName:'Имя', fEmail:'Эл. почта', req:'(обязательно)', opt:'(по желанию)', iWant:'Я хочу',
+  joinH:'Присоединяйтесь к команде Gio', fName:'Имя', fEmail:'Эл. почта', req:'(обязательно)', opt:'(по желанию)', iWant:'Я хочу',
   wNews:'Получать рассылку', wVol:'Стать волонтёром', wDon:'Пожертвовать', countMe:'Я с вами', errEmail:'Введите правильный адрес эл. почты.',
   waysH:'Три способа <em>помочь.</em>',
   w1h:'Подпишитесь на рассылку', w1p:'Короткие новости кампании, события рядом с вами и как проголосовать.', w1b:'Подписаться',
@@ -257,7 +257,7 @@ ru: {
   mailSubj:'Познакомьтесь с Gio Valencia, кандидатом в городской совет Бостона',
   mailHi:'Привет! {name} советует тебе познакомиться с Gio Valencia, кандидатом At-Large в городской совет Бостона.',
   mailHi2:'Привет! Познакомься с Gio Valencia, кандидатом At-Large в городской совет Бостона.',
-  vTable:'Работать за столом на местных мероприятиях', vElse:'Что-то другое', volP:'Помогите час или всю кампанию. Каждая минута имеет значение.', notBos:'Я не живу в Бостоне', errName:'Пожалуйста, введите имя.'
+  vSig:'Собирать подписи', vTable:'Работать за столом на местных мероприятиях', vElse:'Что-то другое', volP:'Помогите час или всю кампанию. Каждая минута имеет значение.', notBos:'Я не живу в Бостоне', errName:'Пожалуйста, введите имя.'
 }
 };
 
