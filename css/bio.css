@@ -27,6 +27,7 @@
 
 .bio-band{position:relative;min-height:80vh;min-height:80svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .bio-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+@media (min-width:901px){.bio-band img{left:0;right:auto;width:118%;max-width:none;object-position:50% 72%}}   /* family sits right of the quote, not under it */
 .bio-band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,27,69,0) 35%,rgba(13,27,69,.75));z-index:1}
 .bio-band blockquote{position:relative;z-index:2;margin:0;padding:0 var(--g) clamp(40px,8vh,90px)}
 .bio-band blockquote p{font-family:var(--disp);font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(40px,6vw,96px);line-height:.92;max-width:14ch}

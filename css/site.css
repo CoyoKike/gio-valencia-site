@@ -42,9 +42,10 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .top{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--head);display:flex;align-items:center;gap:22px;padding:0 var(--g);background:rgba(255,255,255,.97);color:var(--blue);box-shadow:0 1px 0 var(--rule);transition:transform .45s var(--ease),opacity .6s}
 .top.hide{transform:translateY(-100%)}
 .loading .top{opacity:0}
-.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;border:2px solid currentColor;padding:6px 12px 5px;line-height:1;white-space:nowrap}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;text-decoration:none;border:2px solid currentColor;padding:6px 12px 5px;line-height:1;white-space:nowrap}
 .brand-vote{font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .brand-name{font-family:var(--disp);font-weight:900;font-stretch:92%;font-size:22px;text-transform:uppercase;letter-spacing:.01em}
+.brand-office{flex-basis:100%;font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 .nav{display:flex;gap:26px;margin-left:auto}
 .nav a{font-family:var(--disp);font-stretch:108%;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;position:relative;white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
@@ -58,7 +59,7 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 @media (max-width:700px){
   :root{--head:60px}
   .top{gap:10px}
-  .brand-name{font-size:15px}.brand-vote{font-size:9px}.brand{padding:5px 8px 4px}
+  .brand-office{font-size:8px;letter-spacing:.06em}  .brand-name{font-size:15px}.brand-vote{font-size:9px}.brand{padding:5px 8px 4px}
   .lang{padding:0 2px 0 7px;height:38px}.lang select{font-size:13px;max-width:92px}
   .btn-donate{padding:9px 11px;font-size:11px;white-space:nowrap}
 }
@@ -72,7 +73,7 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .hero-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 0%,rgba(255,255,255,.08),transparent 60%);pointer-events:none}
 .hero-vote span{display:inline-block;font-family:var(--disp);font-weight:900;font-size:clamp(16px,1.6vw,24px);text-transform:uppercase;letter-spacing:.08em;border:2.5px solid #fff;padding:3px 12px 1px}
 .hero-title{font-family:var(--disp);font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(58px,min(8.6vw,14vh),150px);line-height:.84;letter-spacing:-.01em;margin-top:14px}
-.hero-sub{margin-top:14px;font-family:var(--disp);font-weight:800;font-size:clamp(14px,1.45vw,22px);letter-spacing:.06em;text-transform:uppercase}
+.hero-sub{margin-top:14px;font-family:var(--disp);font-weight:900;font-size:clamp(17px,1.8vw,27px);letter-spacing:.05em;text-transform:uppercase}
 .hero-lede{margin-top:18px;max-width:40ch;font-size:clamp(18px,1.35vw,21px);color:#dbe3f7}
 .hero-lede em{color:#fff;font-weight:500}
 .join{margin-top:clamp(22px,3.4vh,38px);padding-top:clamp(18px,2.6vh,26px);border-top:2px solid rgba(255,255,255,.35);max-width:640px}
@@ -223,7 +224,7 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .foot{background:#fff;color:var(--blue);padding:22px var(--g) 18px;border-top:2px solid var(--blue)}
 .foot-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);gap:28px;align-items:center}
 .foot-name{font-family:var(--disp);font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(30px,3.2vw,48px);line-height:.9}
-.foot-sub{font-family:var(--disp);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.foot-sub{font-family:var(--disp);font-weight:900;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
 .foot-nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px}
 .foot-nav a,.foot-nav button{background:none;border:0;padding:0;font-family:var(--disp);font-stretch:108%;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--blue)}
 .foot-nav a:hover,.foot-nav button:hover{text-decoration:underline;text-underline-offset:4px}
@@ -237,7 +238,12 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .lineart .la:last-child{stroke:var(--orange)}
 .lineart.static{stroke-width:3.6;margin-top:6px}
 .paid{margin-top:12px;display:inline-block;border:1.5px solid var(--blue);padding:8px 12px;font-family:var(--disp);font-stretch:108%;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-@media (max-width:860px){.foot-main{grid-template-columns:1fr}.foot-sign{justify-self:stretch}}
+.foot-contact{justify-self:end;display:flex;flex-direction:column;gap:4px;font-style:normal;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.04em;text-align:right}
+.foot-contact a{color:var(--blue);text-decoration:none}.foot-contact a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot-contact span{font-weight:600;color:var(--stone)}
+.foot-legal{margin-top:10px;font-family:var(--disp);font-size:12px;letter-spacing:.04em;color:var(--stone)}
+.foot-legal a{color:var(--blue);font-weight:700;margin-left:8px}
+@media (max-width:860px){.foot-main{grid-template-columns:1fr}.foot-sign{justify-self:stretch}.foot-contact{justify-self:start;text-align:left}}
 
 /* dialogs */
 .modal{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:16px}
@@ -286,7 +292,7 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .sign-vote,.sign-name{display:inline-block}
 .sign-vote{font-weight:900;font-stretch:96%;font-size:clamp(22px,3.6vw,58px)}
 .sign-name{font-weight:900;font-stretch:96%;font-size:clamp(40px,8.4vw,136px);letter-spacing:.005em}
-.sign-sub{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(14px,2.5vw,40px);margin-top:.5em}
+.sign-sub{font-family:var(--disp);font-weight:900;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(16px,2.9vw,46px);margin-top:.5em}
 .sign-art{margin-top:clamp(10px,2vw,28px)}
 .js .sign-vote,.js .sign-name,.js .sign-sub{opacity:0}
 .sign-fly{position:fixed;z-index:120;margin:0;pointer-events:none;transform-origin:0 0}

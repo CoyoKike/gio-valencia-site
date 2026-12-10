@@ -15,7 +15,7 @@ es: {
   bC3p2:'Lucha por vivienda asequible, calles seguras y caminables, parques cerca de cada hogar y un lugar real en la mesa para los residentes, en los idiomas que hablan en casa.',
   bCtaH:'Únete al <em>equipo Gio.</em>', bMore:'Lee la historia de Gio',
   skip:'Ir al contenido', nav1:'Participa', nav2:'Lo que Gio defiende', nav3:'Tu voz', nav4:'Sobre Gio', langLabel:'Idioma', donate:'Donar',
-  office:'Concejo Municipal de Boston &ndash; At Large',
+  office:'Concejal de Boston At-Large',
   heroLede:'Organizador comunitario, arquitecto y urbanista. Gio lucha por <em>vivienda asequible y calles seguras y caminables</em> para todos en Boston.',
   joinH:'Únete al equipo Gio', fName:'Nombre', fEmail:'Correo electrónico', req:'(obligatorio)', opt:'(opcional)', iWant:'Quiero',
   wNews:'Recibir el boletín', wVol:'Ser voluntario', wDon:'Donar', countMe:'Cuenta conmigo', errEmail:'Escribe un correo electrónico válido.',
@@ -56,7 +56,7 @@ es: {
 },
 ht: {
   skip:'Ale nan kontni an', nav1:'Patisipe', nav2:'Sa Gio kanpe pou li', nav3:'Vwa w', nav4:'Konsènan Gio', langLabel:'Lang', donate:'Bay don',
-  office:'Konsèy Vil Boston &ndash; At Large',
+  office:'Konseye Vil Boston At-Large',
   heroLede:'Òganizatè kominotè, achitèk ak planifikatè vil. Gio goumen pou <em>lojman abòdab ak lari ki an sekirite pou moun mache</em> pou tout moun nan Boston.',
   joinH:'Antre nan ekip Gio', fName:'Non', fEmail:'Imèl', req:'(obligatwa)', opt:'(si w vle)', iWant:'Mwen vle',
   wNews:'Resevwa bilten an', wVol:'Fè volontè', wDon:'Bay don', countMe:'Konte sou mwen', errEmail:'Tanpri mete yon imèl ki valab.',
@@ -97,7 +97,7 @@ ht: {
 },
 pt: {
   skip:'Ir para o conteúdo', nav1:'Participe', nav2:'O que Gio defende', nav3:'Sua voz', nav4:'Sobre Gio', langLabel:'Idioma', donate:'Doar',
-  office:'Câmara Municipal de Boston &ndash; At Large',
+  office:'Vereador de Boston At-Large',
   heroLede:'Organizador comunitário, arquiteto e urbanista. Gio luta por <em>moradia acessível e ruas seguras e caminháveis</em> para todos em Boston.',
   joinH:'Entre para o time Gio', fName:'Nome', fEmail:'E-mail', req:'(obrigatório)', opt:'(opcional)', iWant:'Eu quero',
   wNews:'Receber a newsletter', wVol:'Ser voluntário', wDon:'Doar', countMe:'Pode contar comigo', errEmail:'Digite um e-mail válido.',
@@ -138,7 +138,7 @@ pt: {
 },
 zh: {
   skip:'跳到內容', nav1:'參與', nav2:'Gio 的主張', nav3:'你的聲音', nav4:'關於 Gio', langLabel:'語言', donate:'捐款',
-  office:'波士頓市議會 &ndash; 全市議員',
+  office:'波士頓全市市議員',
   heroLede:'社區組織者、建築師和城市規劃師。Gio 為<em>可負擔住房，以及安全、適合步行的街道</em>而奮鬥，讓波士頓的每個人受惠。',
   joinH:'加入 Gio 團隊', fName:'姓名', fEmail:'電郵', req:'（必填）', opt:'（選填）', iWant:'我想',
   wNews:'收到電子報', wVol:'當義工', wDon:'捐款', countMe:'算我一份', errEmail:'請輸入有效的電郵。',
@@ -179,7 +179,7 @@ zh: {
 },
 vi: {
   skip:'Đến nội dung', nav1:'Tham gia', nav2:'Lập trường của Gio', nav3:'Tiếng nói của bạn', nav4:'Về Gio', langLabel:'Ngôn ngữ', donate:'Quyên góp',
-  office:'Hội đồng Thành phố Boston &ndash; At Large',
+  office:'Ủy viên Hội đồng Thành phố Boston At-Large',
   heroLede:'Người tổ chức cộng đồng, kiến trúc sư và nhà quy hoạch đô thị. Gio đấu tranh cho <em>nhà ở vừa túi tiền và đường phố an toàn, dễ đi bộ</em> cho mọi người tại Boston.',
   joinH:'Tham gia đội Gio', fName:'Tên', fEmail:'Email', req:'(bắt buộc)', opt:'(không bắt buộc)', iWant:'Tôi muốn',
   wNews:'Nhận bản tin', wVol:'Làm tình nguyện', wDon:'Quyên góp', countMe:'Tôi tham gia', errEmail:'Vui lòng nhập email hợp lệ.',
@@ -220,7 +220,7 @@ vi: {
 },
 ru: {
   skip:'К содержанию', nav1:'Участвовать', nav2:'Позиция Gio', nav3:'Ваш голос', nav4:'О Gio', langLabel:'Язык', donate:'Пожертвовать',
-  office:'Городской совет Бостона &ndash; At Large',
+  office:'Член городского совета Бостона At-Large',
   heroLede:'Общественный организатор, архитектор и градостроитель. Gio борется за <em>доступное жильё и безопасные, удобные для пешеходов улицы</em> для всех жителей Бостона.',
   joinH:'Присоединяйтесь к команде Gio', fName:'Имя', fEmail:'Эл. почта', req:'(обязательно)', opt:'(по желанию)', iWant:'Я хочу',
   wNews:'Получать рассылку', wVol:'Стать волонтёром', wDon:'Пожертвовать', countMe:'Я с вами', errEmail:'Введите правильный адрес эл. почты.',
