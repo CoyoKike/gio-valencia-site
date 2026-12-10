@@ -47,7 +47,7 @@ if (reduce) { setTimeout(lift, 600); } else {
   // zoomed in on Cathy's city while the Orange Line rides through it; then zoom out, the riding
   // train fades and the train in the lower part of the banner appears. Transforms only, so it stays smooth.
   var city = $('#signArt .banner-art'), inner = $('#signArt .art-inner'), ride = $('#signArt .ride-train'), lower = $('#signArt .bottom-train'), wrap = $('#signArt');
-  var T0 = 1.5, RIDE = 5.2, S = innerWidth <= 700 ? 5 : 2.4;
+  var T0 = 1.5, RIDE = 7.5, S = innerWidth <= 700 ? 5 : 2.4;
   var tl = gsap.timeline({ delay: 0.2, onComplete: function wait(){ if (ready()) setTimeout(lift, 400); else setTimeout(wait, 150); } });
   tl.fromTo(sign, { y: 50, opacity: 0, rotateX: 8, transformPerspective: 1200 }, { y: 0, opacity: 1, rotateX: 0, duration: 1.1, ease: 'expo.out' })
     .to('.f1 rect', { strokeDashoffset: 0, duration: 1.1, ease: 'power2.inOut' }, 0.2)
