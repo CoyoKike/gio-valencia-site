@@ -89,11 +89,51 @@ if (!reduce) {
     vm.addEventListener('mouseleave', function(){ mx(0); my(0); });
   }
 
-  // about: the two photos move at different speeds
-  gsap.fromTo('.ap-main', { y: 40 }, { y: -40, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'bottom top', scrub: true } });
-  gsap.fromTo('.ap-small', { y: 30 }, { y: -30, stagger: 0.15, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'bottom top', scrub: true } });
-  gsap.from('.about-photos', { opacity: 0, x: -40, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: '.about', start: 'top 75%' } });
+  // about: Gio's family under the rainbow. The section holds still while you scroll: the photo opens from a
+  // small frame to the whole screen and zooms out (like the city banner), and the other family photos grow
+  // and rush past at different speeds. Then the headline comes up and the page moves on.
+  var phone = innerWidth <= 700;
+  gsap.fromTo('.fam-f', { yPercent: function(n){ return [70, 110, 45, 85][n]; } }, { yPercent: 0, ease: 'none',
+    scrollTrigger: { trigger: '#fam', start: 'top bottom', end: 'top top', scrub: true } });
+  gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#fam', start: 'top top', end: phone ? '+=150%' : '+=200%', pin: true, scrub: 0.6, anticipatePin: 1 } })
+    .fromTo('.fam-hero', { clipPath: phone ? 'inset(14% 18% 14% 18%)' : 'inset(25% 32% 25% 32%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.7 }, 0)
+    .fromTo('.fam-hero img', { scale: 1.8 }, { scale: 1, duration: 0.8 }, 0)
+    .to('.fam-f.a', { x: '-34vw', y: '-95vh', scale: 1.9, rotate: -7, duration: 0.7 }, 0)
+    .to('.fam-f.b', { x: '28vw', y: '-115vh', scale: 2.3, rotate: 6, duration: 0.55 }, 0.06)
+    .to('.fam-f.c', { x: '-36vw', y: '80vh', scale: 2.0, rotate: 5, duration: 0.65 }, 0.1)
+    .to('.fam-f.d', { x: '32vw', y: '90vh', scale: 2.1, rotate: -5, duration: 0.6 }, 0.03)
+    .fromTo('.fam-shade', { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.6)
+    .fromTo('.fam-cap > *', { y: 70, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.07, duration: 0.25 }, 0.68)
+    .to({}, { duration: 0.2 });   // hold the full photo a moment before the page moves on
+} else {
+  gsap.set('.fam-f', { display: 'none' });
 }
+
+/* about: Learn more opens Gio's story right here */
+var moreBtn = $('#bioMoreBtn'), more = $('#bioMore');
+if (moreBtn && more) moreBtn.addEventListener('click', function(){
+  var open = more.hidden;
+  moreBtn.setAttribute('aria-expanded', String(open));
+  $$('[data-st]', moreBtn).forEach(function(s){ s.hidden = (s.dataset.st === 'open') !== open; });
+  if (open) {
+    more.hidden = false;
+    if (reduce) { ScrollTrigger.refresh(); return; }
+    gsap.fromTo(more, { height: 0, opacity: 0 }, { height: more.scrollHeight, opacity: 1, duration: 0.9, ease: 'power3.inOut',
+      onComplete: function(){ more.style.height = ''; ScrollTrigger.refresh(); } });
+    gsap.fromTo($$('.chap', more), { y: 80, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.15, duration: 1.1, ease: 'power3.out', delay: 0.15 });
+    if (!more.dataset.fx) {   // the photos and the words drift at different speeds as you read
+      more.dataset.fx = '1';
+      $$('.chap', more).forEach(function(c){
+        gsap.fromTo($('.chap-img', c), { y: 60 }, { y: -60, ease: 'none', scrollTrigger: { trigger: c, start: 'top bottom', end: 'bottom top', scrub: true } });
+        gsap.fromTo($('.chap-txt', c), { y: 20 }, { y: -20, ease: 'none', scrollTrigger: { trigger: c, start: 'top bottom', end: 'bottom top', scrub: true } });
+      });
+    }
+  } else {
+    if (lenis) lenis.scrollTo(moreBtn, { offset: -innerHeight * 0.4 }); else moreBtn.scrollIntoView({ block: 'center' });
+    gsap.to(more, { height: 0, opacity: 0, duration: 0.6, ease: 'power3.inOut',
+      onComplete: function(){ more.hidden = true; more.style.height = ''; more.style.opacity = ''; ScrollTrigger.refresh(); } });
+  }
+});
 
 /* ---------- dialogs ---------- */
 var openModal = null, lastFocus = null;

@@ -380,3 +380,37 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .fb-inner img{display:block;width:100%;height:auto}
 .fb-inner .fb-train{position:absolute;left:4.5417%;top:76.632%;width:24.875%}
 @media (max-width:700px){.fb-inner{width:180%;margin-left:-4%}}
+
+/* About: the rainbow family photo opens to the full screen while the other family photos rush past (site.js) */
+.about{display:block;padding:0}
+.fam{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--ink)}
+.fam-hero{position:absolute;inset:0;margin:0;overflow:hidden}
+.fam-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform-origin:56% 78%}
+.fam-shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(13,27,69,0) 50%,rgba(13,27,69,.82))}
+.fam-f{position:absolute;margin:0;z-index:3;border:6px solid #fff;background:#fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.fam-f img{display:block;width:100%;height:100%;object-fit:cover}
+.fam-f.a{left:5%;top:9%;width:24vw;aspect-ratio:4/3}
+.fam-f.b{right:6%;top:7%;width:15vw;aspect-ratio:4/5}
+.fam-f.b img{object-position:50% 30%}
+.fam-f.c{left:10%;bottom:7%;width:14vw;aspect-ratio:4/5}
+.fam-f.d{right:5%;bottom:9%;width:23vw;aspect-ratio:4/3}
+.fam-cap{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:0 var(--g) clamp(36px,7vh,80px);color:#fff}
+.fam-cap .label{color:#fff;opacity:.85}
+.fam-cap .about-h,.fam-cap .about-h em{color:#fff}
+.fam-cap .about-h{max-width:15ch;text-shadow:0 2px 24px rgba(13,27,69,.45)}
+.about-body{padding:clamp(70px,10vh,120px) 0 clamp(40px,6vh,70px)}
+.about-copy{padding:0 var(--g);max-width:1180px;margin:0 auto}
+.about-lede{max-width:52ch}
+.about-more{margin-top:32px;cursor:pointer}
+.bio-more{overflow:hidden;margin-top:clamp(40px,6vh,70px)}
+.bio-more .chap-img img[alt="Gio Valencia"]{aspect-ratio:4/5}
+@media (max-width:700px){
+  .fam-hero{inset:auto 0;top:calc(50% - 37.5vw);height:75vw}
+  .fam-shade{display:none}
+  .fam-f.a{left:4%;top:7%;width:46vw}
+  .fam-f.b{right:4%;top:5%;width:30vw}
+  .fam-f.c{left:6%;bottom:16%;width:30vw}
+  .fam-f.d{right:4%;bottom:20%;width:44vw}
+  .fam-cap{padding-bottom:max(28px,env(safe-area-inset-bottom,0px))}
+  .fam-cap .about-h{font-size:clamp(34px,9vw,44px)}
+}
