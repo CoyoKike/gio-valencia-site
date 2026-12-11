@@ -414,3 +414,4 @@ html.loading,html.loading body{overflow:hidden;height:100%}
   .fam-cap{padding-bottom:max(28px,env(safe-area-inset-bottom,0px))}
   .fam-cap .about-h{font-size:clamp(34px,9vw,44px)}
 }
+.bio-more .chap-txt p.bio-quote{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:clamp(21px,1.7vw,25px);line-height:1.45;color:var(--ink,#0d1b45);border-left:3px solid var(--blue,#2d6cdf);padding-left:20px}
