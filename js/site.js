@@ -93,11 +93,18 @@ if (!reduce) {
   // small frame to the whole screen and zooms out (like the city banner), and the other family photos grow
   // and rush past at different speeds. Then the headline comes up and the page moves on.
   var phone = innerWidth <= 700;
+  gsap.set('.fam-hero', { xPercent: -50, yPercent: -50, x: 0, y: 0 });
   gsap.fromTo('.fam-f', { yPercent: function(n){ return [70, 110, 45, 85][n]; } }, { yPercent: 0, ease: 'none',
     scrollTrigger: { trigger: '#fam', start: 'top bottom', end: 'top top', scrub: true } });
-  gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#fam', start: 'top top', end: phone ? '+=150%' : '+=200%', pin: true, scrub: 0.6, anticipatePin: 1 } })
-    .fromTo('.fam-hero', { clipPath: phone ? 'inset(14% 18% 14% 18%)' : 'inset(25% 32% 25% 32%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.7 }, 0)
-    .fromTo('.fam-hero img', { scale: 1.8 }, { scale: 1, duration: 0.8 }, 0)
+  gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#fam', start: 'top top', end: phone ? '+=150%' : '+=200%', pin: true, scrub: 0.6, anticipatePin: 1, invalidateOnRefresh: true } })
+    .fromTo('.fam-hero', {
+        width: function(){ return innerWidth * (phone ? 0.66 : 0.36); },
+        height: function(){ return innerWidth * (phone ? 0.66 : 0.36) * 0.75; },
+        borderWidth: 6 },
+      { width: function(){ return innerWidth; },
+        height: function(){ return phone ? innerWidth * 0.75 : document.getElementById('fam').offsetHeight; },
+        borderWidth: 0, duration: 0.7 }, 0)
+    .fromTo('.fam-hero img', { scale: 1.12 }, { scale: 1, duration: 0.8 }, 0)
     .to('.fam-f.a', { x: '-34vw', y: '-95vh', scale: 1.9, rotate: -7, duration: 0.7 }, 0)
     .to('.fam-f.b', { x: '28vw', y: '-115vh', scale: 2.3, rotate: 6, duration: 0.55 }, 0.06)
     .to('.fam-f.c', { x: '-36vw', y: '80vh', scale: 2.0, rotate: 5, duration: 0.65 }, 0.1)

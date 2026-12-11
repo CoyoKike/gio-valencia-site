@@ -384,7 +384,7 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 /* About: the rainbow family photo opens to the full screen while the other family photos rush past (site.js) */
 .about{display:block;padding:0}
 .fam{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--ink)}
-.fam-hero{position:absolute;inset:0;margin:0;overflow:hidden}
+.fam-hero{position:absolute;left:50%;top:50%;width:100%;height:100%;transform:translate(-50%,-50%);margin:0;overflow:hidden;box-sizing:border-box;border:0 solid #fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
 .fam-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform-origin:56% 78%}
 .fam-shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(13,27,69,0) 50%,rgba(13,27,69,.82))}
 .fam-f{position:absolute;margin:0;z-index:3;border:6px solid #fff;background:#fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
@@ -405,7 +405,7 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .bio-more{overflow:hidden;margin-top:clamp(40px,6vh,70px)}
 .bio-more .chap-img img[alt="Gio Valencia"]{aspect-ratio:4/5}
 @media (max-width:700px){
-  .fam-hero{inset:auto 0;top:calc(50% - 37.5vw);height:75vw}
+  .fam-hero{height:75vw}
   .fam-shade{display:none}
   .fam-f.a{left:4%;top:7%;width:46vw}
   .fam-f.b{right:4%;top:5%;width:30vw}
