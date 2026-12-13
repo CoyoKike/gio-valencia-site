@@ -422,3 +422,10 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .label{color:var(--orange-ink)}
 .about-more{color:var(--orange-ink);border-color:var(--orange)}
 .about-more:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+/* more orange: donate buttons, amount hover, footer line */
+.btn-donate,[data-open="donate"].btn-blue{background:var(--orange);color:var(--ink)}
+.btn-donate:hover,[data-open="donate"].btn-blue:hover{background:#ff9f1c;color:var(--ink)}
+.amounts button:hover,.amounts button:focus-visible{background:var(--orange);color:var(--ink)}
+.give{box-shadow:0 6px 0 var(--orange) inset,0 -6px 0 var(--orange) inset}
+.foot{border-top:4px solid var(--orange)}
+.give .h2 em{color:var(--orange)}
