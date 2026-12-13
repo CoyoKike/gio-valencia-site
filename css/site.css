@@ -42,10 +42,10 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .top{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--head);display:flex;align-items:center;gap:22px;padding:0 var(--g);background:rgba(255,255,255,.97);color:var(--blue);box-shadow:0 1px 0 var(--rule);transition:transform .45s var(--ease),opacity .6s}
 .top.hide{transform:translateY(-100%)}
 .loading .top{opacity:0}
-.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;text-decoration:none;border:2px solid currentColor;padding:6px 12px 5px;line-height:1;white-space:nowrap}
+.brand{display:inline-grid;grid-template-columns:1fr auto auto 1fr;justify-content:center;align-items:baseline;text-align:center;gap:4px 8px;text-decoration:none;border:2px solid currentColor;padding:6px 12px 5px;line-height:1;white-space:nowrap}
 .brand-vote{font-family:var(--disp);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .brand-name{font-family:var(--disp);font-weight:900;font-stretch:92%;font-size:22px;text-transform:uppercase;letter-spacing:.01em}
-.brand-office{flex-basis:100%;font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.brand-vote{grid-column:2}.brand-name{grid-column:3}.brand-office{grid-column:1/-1;font-family:var(--disp);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 .nav{display:flex;gap:26px;margin-left:auto}
 .nav a{font-family:var(--disp);font-stretch:108%;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;position:relative;white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
@@ -415,3 +415,4 @@ html.loading,html.loading body{overflow:hidden;height:100%}
   .fam-cap .about-h{font-size:clamp(34px,9vw,44px)}
 }
 .bio-more .chap-txt p.bio-quote{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:clamp(21px,1.7vw,25px);line-height:1.45;color:var(--ink,#0d1b45);border-left:3px solid var(--blue,#2d6cdf);padding-left:20px}
+@media (max-width:440px){.hero-sub{font-size:min(17px,3.7vw);letter-spacing:.03em}.brand-office{font-size:7.5px;letter-spacing:.02em;white-space:normal;text-wrap:balance;line-height:1.15}.brand{padding:5px 6px 4px}}
