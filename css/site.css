@@ -4,7 +4,7 @@
 @font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif-italic.woff2) format("woff2");font-weight:300 600;font-style:italic;font-display:swap}
 
 :root{
-  --white:#ffffff;--paper:#f4f6fb;--blue:#1d3c95;--blue-deep:#142a6b;--ink:#0d1b45;--sky:#e6edfa;--rule:#d5dcec;--stone:#5b6479;--orange:#ed8b00;
+  --white:#ffffff;--paper:#f4f6fb;--blue:#1d3c95;--blue-deep:#142a6b;--ink:#0d1b45;--sky:#e6edfa;--rule:#d5dcec;--stone:#5b6479;--orange:#ed8b00;--orange-ink:#b35900;
   --g:clamp(16px,4vw,64px);--head:68px;
   --disp:Archivo,"Arial Narrow",system-ui,sans-serif;
   --text:"Source Serif 4",Georgia,serif;
@@ -416,3 +416,9 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 }
 .bio-more .chap-txt p.bio-quote{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:clamp(21px,1.7vw,25px);line-height:1.45;color:var(--ink,#0d1b45);border-left:3px solid var(--blue,#2d6cdf);padding-left:20px}
 @media (max-width:440px){.hero-sub{font-size:min(17px,3.7vw);letter-spacing:.03em}.brand-office{font-size:7.5px;letter-spacing:.02em;white-space:normal;text-wrap:balance;line-height:1.15}.brand{padding:5px 6px 4px}}
+
+/* third color: the Orange Line orange */
+.top{box-shadow:0 -3px 0 var(--blue) inset,0 3px 0 var(--orange)}
+.label{color:var(--orange-ink)}
+.about-more{color:var(--orange-ink);border-color:var(--orange)}
+.about-more:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
