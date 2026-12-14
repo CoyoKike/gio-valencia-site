@@ -3,7 +3,7 @@
 /* Campaign settings: paste the ActBlue link and the Google Form endpoints here once they exist. */
 var SHEET = 'https://script.google.com/macros/s/AKfycby-WfxPSexWerlP3b-qNX4YQKjmZHv8Fkbj8wCtjteJgUdIZ6KxNgwnkp7Rzua-fmiK/exec';
 var CONFIG = {
-  actblue: '',          // e.g. https://secure.actblue.com/donate/gio-valencia  (?amount= is added)
+  actblue: 'https://secure.actblue.com/donate/gioforboston',          // e.g. https://secure.actblue.com/donate/gio-valencia  (?amount= is added)
   forms: { join: SHEET, news: SHEET, volunteer: SHEET, survey: SHEET },  // all go to the gio@ Google Sheet (Apps Script web app)
   site: 'https://gioforboston.com'
 };
