@@ -451,3 +451,8 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .chips-orange label span:hover{background:#ff9f1c;border-color:#ff9f1c}
 .chips-orange input:checked+span{background:var(--ink);border-color:var(--orange);color:#fff}
 .chips-orange input:checked+span::before{background:var(--orange);box-shadow:inset 0 0 0 2px var(--ink)}
+/* volunteer choices: orange frame, fills orange when picked */
+.chips-orange label span{background:#fff;border:2px solid var(--orange);color:var(--ink)}
+.chips-orange label span:hover{background:#fff4e6;border-color:var(--orange)}
+.chips-orange input:checked+span{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.chips-orange input:checked+span::before{background:var(--ink);box-shadow:inset 0 0 0 2px var(--orange)}
