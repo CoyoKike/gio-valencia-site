@@ -241,7 +241,7 @@ $$('#surveyForm input[name=pri]').forEach(function(c){
 });
 
 /* share with a friend: opens the visitor's own email with the message written */
-$('#shareForm').addEventListener('submit', function(e){
+$('#shareForm') && $('#shareForm').addEventListener('submit', function(e){
   e.preventDefault(); var f = e.target;
   var to = f.to.value.split(/[\s,;]+/).filter(okEmail).join(',');
   var from = f.from.value.trim();
@@ -250,7 +250,7 @@ $('#shareForm').addEventListener('submit', function(e){
                    : T('mailHi2', 'Hi! Check out Gio Valencia, running for Boston City Council At-Large.')) + '\n\n' + CONFIG.site;
   location.href = 'mailto:?bcc=' + encodeURIComponent(to) + '&subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
 });
-$('#copyLink').addEventListener('click', function(){
+$('#copyLink') && $('#copyLink').addEventListener('click', function(){
   var done = function(){ $('#copied').hidden = false; setTimeout(function(){ $('#copied').hidden = true; }, 2500); };
   if (navigator.clipboard) navigator.clipboard.writeText(CONFIG.site).then(done, done); else done();
 });
