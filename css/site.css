@@ -420,8 +420,8 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 /* third color: the Orange Line orange */
 .top{box-shadow:0 -3px 0 var(--blue) inset,0 3px 0 var(--orange)}
 .label{color:var(--orange-ink)}
-.about-more{color:var(--orange-ink);border-color:var(--orange)}
-.about-more:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.about-more{background:var(--orange);color:var(--ink);border-color:var(--orange)}
+.about-more:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
 /* more orange: donate buttons, amount hover, footer line */
 .btn-donate,[data-open="donate"].btn-blue{background:var(--orange);color:var(--ink)}
 .btn-donate:hover,[data-open="donate"].btn-blue:hover{background:#ff9f1c;color:var(--ink)}
@@ -456,3 +456,34 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .chips-orange label span:hover{background:#fff4e6;border-color:var(--orange)}
 .chips-orange input:checked+span{background:var(--orange);border-color:var(--orange);color:var(--ink)}
 .chips-orange input:checked+span::before{background:var(--ink);box-shadow:inset 0 0 0 2px var(--orange)}
+
+/* 12/14/2026 feedback */
+.hero-sub,.brand-office,.sign-sub,.foot-sub{color:var(--orange)}
+.stands-lede{max-width:none}
+.amounts-7{grid-template-columns:repeat(4,minmax(0,1fr))}
+.amounts-7 button{font-size:clamp(22px,2vw,32px)}
+.amounts-7 .amt-other{grid-column:span 2}
+@media (max-width:520px){.amounts-7{grid-template-columns:repeat(2,minmax(0,1fr))}.amounts-7 .amt-other{grid-column:auto}}
+.check-note{margin-top:16px;font-size:16px;color:#fff}
+.check-note .check-addr{font-weight:700}
+.modal-blue .check-note{text-align:center}
+.about{display:block;padding:0}
+.about-intro{padding-top:clamp(90px,13vh,160px)}
+.about-intro .about-copy{padding:0;max-width:none;margin:0}
+.about-intro .about-h{font-size:clamp(44px,5vw,84px);max-width:none}
+.about-intro .about-more{margin-top:30px}
+.about-body{padding:0 0 clamp(40px,6vh,70px)}
+.bio-rainbow{margin:0 0 clamp(20px,4vh,50px)}
+.bio-rainbow img{display:block;width:100%;height:auto;max-height:88vh;object-fit:cover;object-position:50% 20%}
+.give .h2{font-size:clamp(40px,4.4vw,76px)}
+@media (max-width:520px){.amounts-7 .amt-other{grid-column:span 2}}
+.foot-main{grid-template-columns:minmax(0,1fr) auto}
+.foot-donate{justify-self:end;padding:20px 48px;font-size:18px}
+@media (max-width:700px){.foot-main{grid-template-columns:1fr}.foot-donate{justify-self:start;padding:14px 30px;font-size:15px}}
+/* Your voice: bigger photo, title sits below the people */
+@media (min-width:901px){
+  .voice{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+  .voice-media{min-height:max(820px,100vh)}
+  .voice-media img{top:-6%;height:100%;object-position:30% 0%!important}
+  .voice-media::after{background:linear-gradient(180deg,rgba(13,27,69,0) 62%,rgba(13,27,69,.92) 84%)}
+}

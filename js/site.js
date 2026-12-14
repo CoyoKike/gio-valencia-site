@@ -1,9 +1,10 @@
 (function(){
 'use strict';
 /* Campaign settings: paste the ActBlue link and the Google Form endpoints here once they exist. */
+var SHEET = 'https://script.google.com/macros/s/AKfycby-WfxPSexWerlP3b-qNX4YQKjmZHv8Fkbj8wCtjteJgUdIZ6KxNgwnkp7Rzua-fmiK/exec';
 var CONFIG = {
   actblue: '',          // e.g. https://secure.actblue.com/donate/gio-valencia  (?amount= is added)
-  forms: { join: '', news: '', volunteer: '', survey: '' },  // Google Forms formResponse URLs
+  forms: { join: SHEET, news: SHEET, volunteer: SHEET, survey: SHEET },  // all go to the gio@ Google Sheet (Apps Script web app)
   site: 'https://gioforboston.com'
 };
 
@@ -93,6 +94,7 @@ if (!reduce) {
   // small frame to the whole screen and zooms out (like the city banner), and the other family photos grow
   // and rush past at different speeds. Then the headline comes up and the page moves on.
   var phone = innerWidth <= 700;
+  if (document.getElementById('fam')) {
   gsap.set('.fam-hero', { xPercent: -50, yPercent: -50, x: 0, y: 0 });
   gsap.fromTo('.fam-f', { yPercent: function(n){ return [70, 110, 45, 85][n]; } }, { yPercent: 0, ease: 'none',
     scrollTrigger: { trigger: '#fam', start: 'top bottom', end: 'top top', scrub: true } });
@@ -112,6 +114,7 @@ if (!reduce) {
     .fromTo('.fam-shade', { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.6)
     .fromTo('.fam-cap > *', { y: 70, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.07, duration: 0.25 }, 0.68)
     .to({}, { duration: 0.2 });   // hold the full photo a moment before the page moves on
+  }
 } else {
   gsap.set('.fam-f', { display: 'none' });
 }
@@ -193,6 +196,7 @@ function okEmail(v){ return /^\S+@\S+\.\S+$/.test(v.trim()); }
 function send(kind, data){
   var url = CONFIG.forms[kind]; if (!url) return;
   var body = new URLSearchParams(); Object.keys(data).forEach(function(k){ body.append(k, data[k]); });
+  body.append('form', kind); body.append('lang', document.documentElement.lang || 'en');   // the Apps Script files each form in its own tab
   fetch(url, { method: 'POST', mode: 'no-cors', body: body }).catch(function(){});
 }
 function collect(f){
@@ -214,9 +218,8 @@ $('#heroForm').addEventListener('submit', function(e){
   var wantsGive = f.querySelector('input[value=donate]').checked;
   var wantsVol = f.querySelector('input[value=volunteer]').checked;
   f.reset(); f.querySelector('input[value=news]').checked = true;
-  if (wantsVol) { show('volunteer'); var v = $('#m-volunteer form'); v.email.value = d.email || ''; if (d.name) v.name.value = d.name; }
-  else if (wantsGive) show('donate');
-  else show('thanks');
+  var v = $('#m-volunteer form'); v.email.value = d.email || ''; if (d.name) v.name.value = d.name;   // ready if they pick Volunteer
+  show('thanks');
 });
 $$('.mform').forEach(function(f){
   f.addEventListener('submit', function(e){
