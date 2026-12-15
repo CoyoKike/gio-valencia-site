@@ -506,3 +506,6 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .foot-social{display:flex;gap:18px;margin-top:12px}
 .foot-social a{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);text-decoration:none}
 .foot-social a:hover{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:700px){.move-photos figure:nth-child(3){order:-1}.move-photos figure:nth-child(1){order:-2}}
+.hero-head{width:fit-content;max-width:100%}.hero-lede{max-width:none;contain:inline-size}
+.js.loading .hero-head>*{opacity:0;transform:translateY(30px)}.hero-head>*{transition:opacity .9s var(--ease),transform .9s var(--ease)}.hero-head>*:nth-child(2){transition-delay:.06s}.hero-head>*:nth-child(3){transition-delay:.12s}.hero-head>*:nth-child(4){transition-delay:.18s}
