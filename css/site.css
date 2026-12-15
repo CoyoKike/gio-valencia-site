@@ -509,3 +509,4 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 @media (max-width:700px){.move-photos figure:nth-child(3){order:-1}.move-photos figure:nth-child(1){order:-2}}
 .hero-head{width:fit-content;max-width:100%}.hero-lede{max-width:none;contain:inline-size}
 .js.loading .hero-head>*{opacity:0;transform:translateY(30px)}.hero-head>*{transition:opacity .9s var(--ease),transform .9s var(--ease)}.hero-head>*:nth-child(2){transition-delay:.06s}.hero-head>*:nth-child(3){transition-delay:.12s}.hero-head>*:nth-child(4){transition-delay:.18s}
+@media (min-width:1240px){.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:14px}.foot-bottom>*{margin-top:0!important}.foot-bottom .foot-contact{margin-top:0}}
