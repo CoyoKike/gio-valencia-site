@@ -491,3 +491,18 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 .bio-rainbow{position:relative;z-index:0;width:min(1000px,calc(100% - 2*var(--g) - 14px),calc((100svh - 160px)*4/3));margin:clamp(30px,5vh,60px) auto clamp(40px,7vh,80px)}
 .bio-rainbow img{width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto}
 .bio-rainbow::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--blue);z-index:-1}
+
+/* movement band: three photos of neighbors under one call to action */
+.move{padding:clamp(80px,12vh,140px) var(--g);background:var(--paper)}
+.move-h{max-width:22ch;margin-bottom:clamp(28px,4vw,48px)}
+.move-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.move-photos figure{margin:0;aspect-ratio:3/2;overflow:hidden;border-radius:6px}
+.move-photos img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.move-photos{grid-template-columns:1fr}.move-photos figure{aspect-ratio:4/3}}
+.community{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin:clamp(24px,3vw,40px) var(--g) 0}
+.community figure{margin:0;aspect-ratio:3/2;overflow:hidden;border-radius:6px}
+.community img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.community{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.foot-social{display:flex;gap:18px;margin-top:12px}
+.foot-social a{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);text-decoration:none}
+.foot-social a:hover{text-decoration:underline;text-underline-offset:4px}

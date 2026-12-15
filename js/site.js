@@ -45,7 +45,7 @@ var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.is
 $$('.rv').forEach(function(el){ io.observe(el); });
 
 /* wide photo opens to full bleed */
-if (!reduce) {
+if (!reduce && document.getElementById('wideFrame')) {
   gsap.fromTo('#wideFrame', { clipPath: 'inset(8% 8% 8% 8%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none',
     scrollTrigger: { trigger: '#wideFrame', start: 'top 85%', end: 'top top', scrub: true } });
   gsap.fromTo('#wideFrame img', { yPercent: -8, scale: 1.1 }, { yPercent: 6, scale: 1, ease: 'none',

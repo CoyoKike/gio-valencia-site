@@ -4,6 +4,7 @@
 'use strict';
 var L = {
 es: {
+  moveH:'Únete hoy a nuestro movimiento. <em>¡Dona, sé voluntario y ayuda a correr la voz!</em>',
   aboutS2:'Durante dos décadas ha trabajado hombro a hombro con residentes de East Boston, Jamaica Plain, Roslindale, Roxbury y West Roxbury como organizador comunitario, arquitecto y urbanista, por la vivienda asequible, escuelas más fuertes, los pequeños negocios y los derechos de los inmigrantes.',
   checkP:'O envía un cheque a:',
   aMore:'Conoce a Gio',
@@ -45,10 +46,10 @@ es: {
   p2h:'Calles para todos', p2p:'Ciclovías seguras, aceras donde puedas pasar con un cochecito y autobuses que lleguen a tiempo.',
   p3h:'Espacios abiertos donde los niños puedan jugar', p3p:'Un parque a poca distancia de cada hogar, donde los vecinos puedan caminar, correr y conectarse.',
   p4h:'Los vecinos en la mesa', p4p:'Los residentes planifican sus vecindarios desde el primer día, en los idiomas que ya hablan en casa.',
-  prIntro:'Prioridades iniciales: a medida que escuchemos tus necesidades, ampliaremos nuestra plataforma.',
+  prIntro:'Empezamos con estos temas centrales y dejamos la pluma en tus manos. ¡Acompáñanos en la campaña, comparte tu historia y ayúdanos a construir el resto de nuestra plataforma!',
   q1h:'Ampliar la vivienda asequible y la estabilidad de vivienda', q1p:'Aumentar la oferta de viviendas realmente asequibles en todos los vecindarios, proteger a los inquilinos del desplazamiento y asegurar que nuestros jóvenes y adultos mayores puedan quedarse en nuestra ciudad.',
   q2h:'Apoyar a las comunidades inmigrantes', q2p:'Garantizar acceso equitativo a los servicios de la ciudad, acceso en su idioma y protecciones legales para todos los residentes.',
-  q3h:'Mejorar y ampliar la educación pública', q3p:'Fortalecer las Escuelas Públicas de Boston con mejores recursos, apoyo de educación especial y más cupos de educación temprana.',
+  q3h:'Excelentes escuelas en cada vecindario', q3p:'Fortalecer las Escuelas Públicas de Boston con mejores recursos en el aula, más opciones para estudiantes y padres, y buenas escuelas locales donde las familias puedan quedarse y construir comunidad juntas.',
   q4h:'Proteger y hacer crecer los pequeños negocios', q4p:'Reducir la burocracia, apoyar las calles comerciales locales y ayudar a que los emprendedores del vecindario prosperen.',
   q5h:'Apoyar a los adultos mayores', q5p:'Ayudar a las personas mayores a envejecer en su hogar de forma segura con alivio del impuesto a la propiedad, transporte accesible y centros comunitarios para mayores sólidos.',
   q6h:'Activar parques, espacios abiertos y transporte público', q6p:'Invertir en parques vecinales vibrantes y bien cuidados, llenos de actividades y eventos, mientras ampliamos opciones de transporte confiables, asequibles y accesibles.',
@@ -79,6 +80,7 @@ es: {
   vSig:'Recoger firmas', vTable:'Atender una mesa en eventos comunitarios', vElse:'Otra cosa', volP:'Sé voluntario por una hora o por toda la campaña. Cada minuto cuenta.', notBos:'No vivo en Boston', errName:'Escribe tu nombre.'
 },
 ht: {
+  moveH:'Antre nan mouvman nou an jodi a. <em>Fè yon don, fè volontè, epi ede gaye nouvèl la!</em>',
   aboutS2:'Pandan ven ane, li travay kòt a kòt ak rezidan East Boston, Jamaica Plain, Roslindale, Roxbury ak West Roxbury kòm òganizatè kominotè, achitèk ak planifikatè iben, pou lojman abòdab, pi bon lekòl, ti biznis ak dwa imigran yo.',
   checkP:'Oswa voye yon chèk bay:',
   aMore:'Konnen Gio',
@@ -115,10 +117,10 @@ ht: {
   p2h:'Lari pou tout moun', p2p:'Wout bisiklèt ki an sekirite, twotwa kote w ka pouse yon pousèt, ak bis ki rive alè.',
   p3h:'Espas ouvè kote timoun ka jwe', p3p:'Yon pak toupre chak kay, kote vwazen ka mache, kouri e rankontre.',
   p4h:'Vwazen yo sou tab la', p4p:'Rezidan yo planifye katye yo depi premye jou a, nan lang yo deja pale lakay yo.',
-  prIntro:'Premye priyorite yo: pandan n ap koute bezwen w, n ap elaji platfòm nou an.',
+  prIntro:'N ap kòmanse ak sijè prensipal sa yo, epi n ap kite plim nan nan men w. Vin jwenn nou sou wout kanpay la, pataje istwa w, epi ede nou bati rès platfòm nou an!',
   q1h:'Ogmante lojman abòdab ak estabilite lojman', q1p:'Ogmante kantite kay ki vrèman abòdab nan chak katye, pwoteje lokatè yo pou yo pa deplase, epi asire jèn nou yo ak granmoun nou yo ka rete nan vil nou an.',
   q2h:'Sipòte kominote imigran yo', q2p:'Asire tout rezidan jwenn sèvis vil la ak jistis, sèvis nan lang yo, ak pwoteksyon legal.',
-  q3h:'Amelyore ak elaji edikasyon piblik', q3p:'Ranfòse Lekòl Piblik Boston ak plis resous, sipò pou edikasyon espesyal, ak plis plas pou timoun piti.',
+  q3h:'Bon lekòl nan chak katye', q3p:'Ranfòse Lekòl Piblik Boston ak plis resous nan klas yo, plis chwa pou elèv ak paran, ak bon lekòl lokal kote fanmi ka rete epi bati kominote ansanm.',
   q4h:'Pwoteje ak fè ti biznis grandi', q4p:'Diminye papiyè, sipòte lari komèsyal lokal yo, epi ede antreprenè katye yo reyisi.',
   q5h:'Sipòte granmoun aje yo', q5p:'Ede granmoun yo rete lakay yo an sekirite ak soulajman taks pwopriyete, transpò aksesib, ak sant pou granmoun ki solid nan katye yo.',
   q6h:'Anime pak, espas louvri ak transpò piblik', q6p:'Envesti nan pak katye ki byen anime e byen okipe, ak anpil aktivite ak evènman, epi elaji opsyon transpò ki fyab, abòdab e aksesib.',
@@ -149,6 +151,7 @@ ht: {
   vSig:'Ranmase siyati', vTable:'Kenbe yon tab nan evènman kominotè', vElse:'Yon lòt bagay', volP:'Fè volontè pou inèdtan oswa pou tout kanpay la. Chak minit konte.', notBos:'Mwen pa rete Boston', errName:'Tanpri mete non ou.'
 },
 pt: {
+  moveH:'Junte-se ao nosso movimento hoje. <em>Doe, seja voluntário e ajude a espalhar a notícia!</em>',
   aboutS2:'Há duas décadas ele trabalha lado a lado com moradores de East Boston, Jamaica Plain, Roslindale, Roxbury e West Roxbury como organizador comunitário, arquiteto e urbanista, por moradia acessível, escolas mais fortes, pequenos negócios e os direitos dos imigrantes.',
   checkP:'Ou envie um cheque para:',
   aMore:'Conheça Gio',
@@ -185,10 +188,10 @@ pt: {
   p2h:'Ruas para todos', p2p:'Ciclovias seguras, calçadas onde dá para passar com um carrinho de bebê e ônibus que chegam na hora.',
   p3h:'Espaços abertos onde as crianças possam brincar', p3p:'Um parque a uma curta caminhada de cada casa, onde os vizinhos possam caminhar, correr e se conectar.',
   p4h:'Vizinhos à mesa', p4p:'Os moradores planejam seus bairros desde o primeiro dia, nos idiomas que já falam em casa.',
-  prIntro:'Prioridades iniciais: à medida que ouvirmos as suas necessidades, vamos ampliar nossa plataforma.',
+  prIntro:'Estamos começando com estes temas centrais e deixando a caneta nas suas mãos. Junte-se a nós na campanha, compartilhe sua história e ajude-nos a construir o resto da nossa plataforma!',
   q1h:'Ampliar a moradia acessível e a estabilidade habitacional', q1p:'Aumentar a oferta de moradias realmente acessíveis em todos os bairros, proteger os inquilinos contra o despejo e garantir que nossos jovens e idosos possam continuar em nossa cidade.',
   q2h:'Apoiar as comunidades imigrantes', q2p:'Garantir acesso igualitário aos serviços da cidade, atendimento no próprio idioma e proteções legais para todos os moradores.',
-  q3h:'Melhorar e ampliar a educação pública', q3p:'Fortalecer as Escolas Públicas de Boston com mais recursos, apoio à educação especial e mais vagas na educação infantil.',
+  q3h:'Escolas excelentes em todos os bairros', q3p:'Fortalecer as Escolas Públicas de Boston com mais recursos em sala de aula, mais opções para alunos e pais, e ótimas escolas locais onde as famílias possam ficar e construir comunidade juntas.',
   q4h:'Proteger e fazer crescer os pequenos negócios', q4p:'Reduzir a burocracia, apoiar as ruas comerciais locais e ajudar os empreendedores do bairro a prosperar.',
   q5h:'Apoiar os idosos', q5p:'Ajudar os idosos a envelhecer em casa com segurança, com alívio no imposto predial, transporte acessível e centros comunitários para idosos fortes.',
   q6h:'Ativar parques, espaços abertos e transporte público', q6p:'Investir em parques de bairro vibrantes e bem cuidados, cheios de atividades e eventos, ampliando opções de transporte confiáveis, acessíveis e com bom preço.',
@@ -219,6 +222,7 @@ pt: {
   vSig:'Coletar assinaturas', vTable:'Ficar numa mesa em eventos comunitários', vElse:'Outra coisa', volP:'Seja voluntário por uma hora ou pela campanha inteira. Cada minuto faz diferença.', notBos:'Não moro em Boston', errName:'Digite seu nome.'
 },
 zh: {
+  moveH:'今天就加入我們的運動。<em>捐款、做志工，幫忙宣傳！</em>',
   aboutS2:'二十年來，他作為社區組織者、建築師和城市規劃師，與 East Boston、Jamaica Plain、Roslindale、Roxbury 和 West Roxbury 的居民並肩合作，致力於可負擔住房、更好的學校、小商家和移民權利。',
   checkP:'或將支票寄至：',
   aMore:'認識 Gio',
@@ -255,10 +259,10 @@ zh: {
   p2h:'屬於每個人的街道', p2p:'安全的單車道、可以推嬰兒車的人行道，以及準時到站的巴士。',
   p3h:'讓孩子玩耍的開放空間', p3p:'每個家庭步行可達的公園，讓鄰居散步、跑步和相聚。',
   p4h:'讓鄰居參與決定', p4p:'居民從第一天起就參與規劃自己的社區，用他們在家裡說的語言。',
-  prIntro:'初步優先事項：隨著我們傾聽您的需求，我們將擴展我們的政綱。',
+  prIntro:'我們從這些核心議題開始，並把筆交到你手中。加入我們的競選行列，分享你的故事，幫助我們建立其餘的政綱！',
   q1h:'擴大可負擔住房與住房穩定', q1p:'在每個社區增加真正可負擔的住房供應，保護租客免於被迫搬離，確保我們的年輕人和長者能留在這座城市。',
   q2h:'支持移民社區', q2p:'確保所有居民都能公平使用市政服務、獲得語言協助和法律保護。',
-  q3h:'改善並擴大公共教育', q3p:'為波士頓公立學校提供更好的資源、特殊教育支援，並增加幼兒教育名額。',
+  q3h:'每個社區都有優秀的學校', q3p:'為波士頓公立學校提供更好的課堂資源，給學生和家長更多選擇，並讓每個社區都有好學校，讓家庭可以安居並一起建立社區。',
   q4h:'保護並發展小型企業', q4p:'減少繁文縟節，支持本地商業街，幫助社區創業者蓬勃發展。',
   q5h:'支持長者', q5p:'透過房產稅減免、無障礙交通和完善的社區長者中心，幫助長者安全地在家養老。',
   q6h:'活化公園、開放空間與公共交通', q6p:'投資充滿活動與生氣、維護良好的社區公園，同時擴大可靠、可負擔且無障礙的交通選擇。',
@@ -289,6 +293,7 @@ zh: {
   vSig:'收集簽名', vTable:'在社區活動擺攤', vElse:'其他', volP:'當一小時義工，或整個競選期間都參與。每一分鐘都有影響。', notBos:'我不住在波士頓', errName:'請輸入你的名字。'
 },
 vi: {
+  moveH:'Hãy tham gia phong trào của chúng tôi ngay hôm nay. <em>Quyên góp, làm tình nguyện và giúp lan tỏa thông điệp!</em>',
   aboutS2:'Suốt hai thập kỷ, anh đã sát cánh cùng cư dân East Boston, Jamaica Plain, Roslindale, Roxbury và West Roxbury với vai trò người tổ chức cộng đồng, kiến trúc sư và nhà quy hoạch đô thị, vì nhà ở vừa túi tiền, trường học tốt hơn, doanh nghiệp nhỏ và quyền của người nhập cư.',
   checkP:'Hoặc gửi séc đến:',
   aMore:'Gặp gỡ Gio',
@@ -325,10 +330,10 @@ vi: {
   p2h:'Đường phố cho mọi người', p2p:'Làn xe đạp an toàn, vỉa hè đủ rộng cho xe đẩy em bé, và xe buýt đến đúng giờ.',
   p3h:'Không gian mở cho trẻ em vui chơi', p3p:'Một công viên trong tầm đi bộ từ mọi nhà, nơi hàng xóm đi bộ, chạy bộ và gắn kết.',
   p4h:'Hàng xóm cùng quyết định', p4p:'Cư dân tham gia quy hoạch khu phố ngay từ ngày đầu, bằng ngôn ngữ họ vẫn nói ở nhà.',
-  prIntro:'Những ưu tiên ban đầu: khi lắng nghe nhu cầu của bạn, chúng tôi sẽ mở rộng cương lĩnh của mình.',
+  prIntro:'Chúng tôi bắt đầu với những vấn đề cốt lõi này và trao cây bút vào tay bạn. Hãy cùng chúng tôi vận động, chia sẻ câu chuyện của bạn và giúp xây dựng phần còn lại của cương lĩnh!',
   q1h:'Mở rộng nhà ở vừa túi tiền và ổn định nhà ở', q1p:'Tăng nguồn cung nhà ở thật sự vừa túi tiền ở mọi khu phố, bảo vệ người thuê nhà khỏi bị buộc phải dời đi, và bảo đảm người trẻ và người cao tuổi có thể ở lại thành phố.',
   q2h:'Hỗ trợ cộng đồng di dân', q2p:'Bảo đảm mọi cư dân được tiếp cận công bằng các dịch vụ thành phố, hỗ trợ ngôn ngữ và bảo vệ pháp lý.',
-  q3h:'Cải thiện và mở rộng giáo dục công', q3p:'Củng cố Hệ thống Trường Công Boston với nguồn lực tốt hơn, hỗ trợ giáo dục đặc biệt và thêm chỗ học cho trẻ nhỏ.',
+  q3h:'Trường học xuất sắc ở mọi khu phố', q3p:'Củng cố Hệ thống Trường Công Boston với nguồn lực lớp học tốt hơn, nhiều lựa chọn hơn cho học sinh và phụ huynh, và những ngôi trường địa phương tốt để các gia đình có thể ở lại và cùng nhau xây dựng cộng đồng.',
   q4h:'Bảo vệ và phát triển doanh nghiệp nhỏ', q4p:'Giảm thủ tục rườm rà, hỗ trợ các khu phố buôn bán địa phương và giúp các doanh nhân trong khu phố phát triển.',
   q5h:'Hỗ trợ người cao tuổi', q5p:'Giúp người cao tuổi an toàn sống tại nhà nhờ giảm thuế nhà đất, giao thông dễ tiếp cận và các trung tâm người cao tuổi vững mạnh trong khu phố.',
   q6h:'Làm sống động công viên, không gian mở và giao thông công cộng', q6p:'Đầu tư vào các công viên khu phố sôi động, được chăm sóc tốt, nhiều hoạt động và sự kiện, đồng thời mở rộng các lựa chọn giao thông đáng tin cậy, vừa túi tiền và dễ tiếp cận.',
@@ -359,6 +364,7 @@ vi: {
   vSig:'Thu thập chữ ký', vTable:'Trực bàn tại các sự kiện cộng đồng', vElse:'Việc khác', volP:'Tình nguyện một giờ hay suốt chiến dịch. Mỗi phút đều tạo nên khác biệt.', notBos:'Tôi không sống ở Boston', errName:'Vui lòng nhập tên của bạn.'
 },
 ru: {
+  moveH:'Присоединяйтесь к нашему движению сегодня. <em>Жертвуйте, становитесь волонтёром и рассказывайте другим!</em>',
   aboutS2:'Два десятилетия он работает плечом к плечу с жителями East Boston, Jamaica Plain, Roslindale, Roxbury и West Roxbury как общественный организатор, архитектор и градостроитель — ради доступного жилья, сильных школ, малого бизнеса и прав иммигрантов.',
   checkP:'Или отправьте чек по адресу:',
   aMore:'Познакомьтесь с Gio',
@@ -395,10 +401,10 @@ ru: {
   p2h:'Улицы для всех', p2p:'Безопасные велодорожки, тротуары, по которым можно провезти коляску, и автобусы, приходящие вовремя.',
   p3h:'Открытые пространства, где играют дети', p3p:'Парк в шаговой доступности от каждого дома, где соседи гуляют, бегают и общаются.',
   p4h:'Соседи за столом', p4p:'Жители планируют свои районы с первого дня, на языках, на которых говорят дома.',
-  prIntro:'Первоначальные приоритеты: прислушиваясь к вашим нуждам, мы будем расширять нашу платформу.',
+  prIntro:'Мы начинаем с этих ключевых вопросов и передаём перо в ваши руки. Присоединяйтесь к кампании, поделитесь своей историей и помогите нам дописать нашу программу!',
   q1h:'Доступное и стабильное жилье', q1p:'Увеличить предложение действительно доступного жилья в каждом районе, защитить арендаторов от вытеснения и сделать так, чтобы молодежь и пожилые люди могли остаться в нашем городе.',
   q2h:'Поддержка иммигрантских сообществ', q2p:'Обеспечить всем жителям равный доступ к городским услугам, помощь на их языке и правовую защиту.',
-  q3h:'Улучшение и расширение государственного образования', q3p:'Укрепить государственные школы Бостона: больше ресурсов, поддержка специального образования и больше мест в дошкольном образовании.',
+  q3h:'Отличные школы в каждом районе', q3p:'Укрепить государственные школы Бостона: лучшие ресурсы в классах, больше выбора для учеников и родителей и хорошие местные школы, где семьи могут оставаться и вместе строить сообщество.',
   q4h:'Защита и развитие малого бизнеса', q4p:'Сократить бюрократию, поддержать местные торговые улицы и помочь предпринимателям района процветать.',
   q5h:'Поддержка пожилых людей', q5p:'Помочь пожилым людям безопасно жить у себя дома благодаря льготам по налогу на недвижимость, доступному транспорту и сильным районным центрам для пожилых.',
   q6h:'Парки, открытые пространства и общественный транспорт', q6p:'Вкладывать в живые, ухоженные районные парки с занятиями и мероприятиями и расширять надежный, доступный и удобный общественный транспорт.',

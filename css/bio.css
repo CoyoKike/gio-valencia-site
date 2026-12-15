@@ -51,3 +51,6 @@
   .chap-img{margin-right:10px}
   .bio-band{min-height:62vh}
 }
+
+.duo.stack{grid-template-columns:1fr}
+.duo.stack img{aspect-ratio:3/2}
