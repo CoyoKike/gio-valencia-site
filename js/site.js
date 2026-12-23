@@ -309,7 +309,13 @@ function lift(){
 var heroImg = $('.hero-photo img');
 function ready(){ return heroImg.complete && (!document.fonts || document.fonts.status === 'loaded'); }
 
-if (reduce) { setTimeout(lift, 600); } else {
+/* coming from another page to a section (index.html#stands): go straight there, no loading screen or pop-up */
+var jump = /^#(hero|stands|voice|about|give|move)$/.test(location.hash) ? $(location.hash) : null;
+if (jump) {
+  loader.remove(); html.classList.remove('loading'); if (lenis) lenis.start();
+  var land = function(){ ScrollTrigger.refresh(); scrollTo(0, location.hash === '#hero' ? 0 : jump.getBoundingClientRect().top + scrollY - 60); };
+  land(); addEventListener('load', function(){ setTimeout(land, 60); });
+} else if (reduce) { setTimeout(lift, 600); } else {
   // zoomed in on Cathy's city while the Orange Line rides through it; then zoom out, the riding
   // train fades and the train in the lower part of the banner appears. Transforms only, so it stays smooth.
   var city = $('#signArt .banner-art'), inner = $('#signArt .art-inner'), ride = $('#signArt .ride-train'), lower = $('#signArt .bottom-train'), wrap = $('#signArt');
@@ -349,6 +355,32 @@ if (reduce) { setTimeout(lift, 600); } else {
 }
 /* the loader can be skipped with a click or a key */
 loader.addEventListener('click', function(){ if (tl && tl.isActive()) tl.progress(1); });
+
+/* hero video: the photo turns into the video, and comes back when it ends or is closed.
+   One file per language, English when a language has none.
+   Spanish: add video/gio-intro-es.mp4, then add  es: 'video/gio-intro-es.mp4'  below. */
+var VIDEOS = { en: 'video/gio-intro-en.mp4' };
+(function(){
+  var v = document.getElementById('heroVideo'), play = document.getElementById('heroPlay'), stop = document.getElementById('heroStop'), sel = document.getElementById('langSel');
+  if (!v) return;
+  var fig = v.parentNode;
+  function close(){
+    if (!fig.classList.contains('playing')) return;
+    var had = fig.contains(document.activeElement);
+    v.pause(); v.controls = false; fig.classList.remove('playing');
+    if (had) play.focus({ preventScroll: true });
+    setTimeout(function(){ ScrollTrigger.refresh(); }, 700);
+  }
+  play.addEventListener('click', function(){
+    var f = VIDEOS[document.documentElement.lang] || VIDEOS.en;
+    if (v.getAttribute('src') !== f) v.src = f; else v.currentTime = 0;
+    v.controls = true; fig.classList.add('playing'); v.play(); v.focus({ preventScroll: true });
+    setTimeout(function(){ ScrollTrigger.refresh(); }, 700);
+  });
+  stop.addEventListener('click', close);
+  v.addEventListener('ended', close);
+  if (sel) sel.addEventListener('change', close);
+})();
 
 addEventListener('load', function(){ ScrollTrigger.refresh(); });
 })();
