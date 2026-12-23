@@ -359,7 +359,7 @@ loader.addEventListener('click', function(){ if (tl && tl.isActive()) tl.progres
 /* hero video: the photo turns into the video, and comes back when it ends or is closed.
    One file per language, English when a language has none.
    Spanish: add video/gio-intro-es.mp4, then add  es: 'video/gio-intro-es.mp4'  below. */
-var VIDEOS = { en: 'video/gio-intro-en.mp4' };
+var VIDEOS = { en: 'video/gio-intro-en.mp4?v=2' };
 (function(){
   var v = document.getElementById('heroVideo'), play = document.getElementById('heroPlay'), stop = document.getElementById('heroStop'), sel = document.getElementById('langSel');
   if (!v) return;
