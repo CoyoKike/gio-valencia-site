@@ -24,5 +24,15 @@ ScrollTrigger.batch('.press-card', { start: 'top 95%', once: true, onEnter: func
   gsap.to(els, { opacity: 1, y: 0, duration: 1, stagger: 0.12, ease: 'power3.out' });
   gsap.to(els.map(function(e){ return e.querySelector('img'); }), { scale: 1, duration: 1.6, stagger: 0.12, ease: 'power3.out' });
 } });
+/* interview: fades in, then the video, its outline and the text drift at different speeds */
+var band = document.querySelector('.press-video');
+if (band) {
+  var far = innerWidth > 900 ? 1 : 0.35, st = { trigger: band, start: 'top bottom', end: 'bottom top', scrub: true };
+  gsap.from('.pv-frame video', { opacity: 0, scale: 0.94, duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: '.pv-frame', start: 'top 80%', once: true } });
+  gsap.from('.pv-txt > *', { opacity: 0, x: 40, duration: 1.1, stagger: 0.18, ease: 'power3.out', scrollTrigger: { trigger: '.pv-txt', start: 'top 85%', once: true } });
+  gsap.fromTo('.pv-frame', { y: 60 * far }, { y: -60 * far, ease: 'none', scrollTrigger: st });
+  gsap.fromTo('.pv-frame', { '--drift': 26 * far + 'px' }, { '--drift': -26 * far + 'px', ease: 'none', scrollTrigger: Object.assign({}, st) });
+  gsap.fromTo('.pv-txt', { y: -50 * far }, { y: 50 * far, ease: 'none', scrollTrigger: Object.assign({}, st) });
+}
 addEventListener('load', function(){ ScrollTrigger.refresh(); });
 })();

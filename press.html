@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://www.gioforboston.com/img/share.jpg">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%231d3c95'/%3E%3Crect x='4' y='4' width='32' height='32' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ctext x='20' y='27' font-family='Arial' font-weight='900' font-size='17' fill='%23fff' text-anchor='middle'%3EGV%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/site.css?v=82">
+<link rel="stylesheet" href="css/site.css?v=86">
 <link rel="stylesheet" href="css/a11y.css?v=7">
 </head>
 <body class="press-page">
@@ -94,10 +94,19 @@
   </section>
 
   <section class="press-video">
-    <div class="pv-frame"><iframe src="https://www.facebook.com/plugins/video.php?height=569&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1190651683657760%2F&amp;show_text=false&amp;width=320&amp;t=0" width="320" height="569" title="Facebook video: Gio Valencia, posted by William Peña Lopera" loading="lazy" scrolling="no" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <div class="pv-frame"><video id="pressVid" controls playsinline preload="none" poster="img/p/william-poster.webp" width="720" height="1280" aria-label="Gio Valencia, William Peña Lopera">
+      <source src="video/gio-william.mp4" type="video/mp4">
+      <track kind="subtitles" src="video/subs/william-en.vtt" srclang="en" label="English" default>
+      <track kind="subtitles" src="video/subs/william-es.vtt" srclang="es" label="Español">
+      <track kind="subtitles" src="video/subs/william-ht.vtt" srclang="ht" label="Kreyòl ayisyen">
+      <track kind="subtitles" src="video/subs/william-pt.vtt" srclang="pt" label="Português">
+      <track kind="subtitles" src="video/subs/william-zh.vtt" srclang="zh-Hant" label="中文">
+      <track kind="subtitles" src="video/subs/william-vi.vtt" srclang="vi" label="Tiếng Việt">
+      <track kind="subtitles" src="video/subs/william-ru.vtt" srclang="ru" label="Русский">
+    </video></div>
     <div class="pv-txt">
-      <p class="press-meta"><b>William Peña Lopera</b></p>
-      <h2 class="pv-title" lang="es">Gio Valencia, candidato a concejal general de la ciudad de Boston</h2>
+      <h2 class="h2 pv-title" data-i="pressVidH">Gio’s interview with William Peña Lopera</h2>
+      <blockquote class="pv-quote" data-i="pressQ">“We have to do something as a city to make sure that anyone who wants to open a business can get their permits much faster.”</blockquote>
       <a class="press-go" href="https://www.facebook.com/reel/1190651683657760/" target="_blank" rel="noopener" data-i="pressFb">Watch on Facebook</a>
     </div>
   </section>
@@ -133,9 +142,10 @@
 <script src="js/gsap.min.js"></script>
 <script src="js/ScrollTrigger.min.js"></script>
 <script src="js/lenis.min.js"></script>
-<script src="js/i18n.js?v=51"></script>
+<script src="js/i18n.js?v=54"></script>
 <script src="js/menu.js?v=1"></script>
-<script src="js/press.js?v=2"></script>
+<script src="js/press.js?v=3"></script>
+<script src="js/subs.js?v=1"></script>
 <script src="js/a11y.js?v=2"></script>
 </body>
 </html>
