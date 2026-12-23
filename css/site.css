@@ -55,7 +55,6 @@ em{font-family:var(--text);font-style:italic;font-weight:400;text-transform:none
 .lang select{border:0;background:transparent;color:var(--blue);font-family:var(--disp);font-weight:700;font-size:14px;padding:8px 4px;cursor:pointer}
 .lang select:focus{outline:none}
 .lang:focus-within{border-color:var(--blue)}
-@media (max-width:1100px){.nav{display:none}.lang{margin-left:auto}}
 @media (max-width:700px){
   :root{--head:60px}
   .top{gap:10px}
@@ -544,13 +543,47 @@ html.loading,html.loading body{overflow:hidden;height:100%}
 /* header: five menu items have to fit on smaller laptops */
 @media (min-width:1101px) and (max-width:1500px){.top{gap:16px}.nav{gap:18px}.nav a{font-size:12px;letter-spacing:.05em}.brand{flex:none}.top .btn-donate{padding-left:18px;padding-right:18px}}
 @media (min-width:1101px) and (max-width:1320px){.top-soc{display:none}.nav{gap:14px}}
-@media (max-width:1440px){html[lang="vi"] .nav{display:none}html[lang="vi"] .lang{margin-left:auto}}
-@media (max-width:1220px){.nav{display:none}.lang{margin-left:auto}}
+
+/* menu button: phones, tablets and small laptops (Vietnamese labels are longer, so it starts earlier) */
+.menu-btn{display:none;flex:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;margin-right:-8px;padding:0;border:0;background:none;cursor:pointer}
+.menu-btn i{width:24px;height:3px;background:var(--blue);transition:transform .25s var(--ease),opacity .2s}
+.menu-open .menu-btn i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menu-open .menu-btn i:nth-child(2){opacity:0}
+.menu-open .menu-btn i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.top.menu-open{transform:none}
+@media (max-width:1220px){
+.nav{display:none;position:absolute;top:100%;left:0;right:0;margin:3px 0 0;flex-direction:column;gap:0;background:#fff;padding:6px var(--g) 14px;box-shadow:0 24px 40px -20px rgba(13,27,69,.45);max-height:calc(100vh - var(--head));overflow-y:auto}
+.menu-open .nav{display:flex}
+.nav a{padding:16px 0;font-size:16px;letter-spacing:.06em;border-bottom:1px solid var(--rule)}
+.nav a:last-child{border-bottom:0}
+.nav a::after{display:none}
+.nav a[aria-current]{color:var(--orange-ink)}
+.lang{margin-left:auto}
+.menu-btn{display:flex}
+}
+@media (max-width:1440px){
+html[lang="vi"] .nav{display:none;position:absolute;top:100%;left:0;right:0;margin:3px 0 0;flex-direction:column;gap:0;background:#fff;padding:6px var(--g) 14px;box-shadow:0 24px 40px -20px rgba(13,27,69,.45);max-height:calc(100vh - var(--head));overflow-y:auto}
+html[lang="vi"] .menu-open .nav{display:flex}
+html[lang="vi"] .nav a{padding:16px 0;font-size:16px;letter-spacing:.06em;border-bottom:1px solid var(--rule)}
+html[lang="vi"] .nav a:last-child{border-bottom:0}
+html[lang="vi"] .nav a::after{display:none}
+html[lang="vi"] .nav a[aria-current]{color:var(--orange-ink)}
+html[lang="vi"] .lang{margin-left:auto}
+html[lang="vi"] .menu-btn{display:flex}
+}
+@media (max-width:440px){.top{gap:6px}.top .btn-donate{padding-left:10px;padding-right:10px;letter-spacing:.03em}.lang select{max-width:70px}.menu-btn{width:40px}.brand{display:flex;flex-direction:column;align-items:center;flex:none}.brand-office{width:min-content;min-width:100%}}
+@media (max-width:400px){.top .btn-donate{padding-left:7px;padding-right:7px;font-size:10px}.lang select{max-width:62px}}
+@media (max-width:350px){.top{gap:4px;padding:0 10px}.brand-name{font-size:13px}.brand-office{font-size:6.5px}.lang select{max-width:56px;font-size:11px}.menu-btn{width:36px;margin-right:-6px}html[lang="ru"] .top .btn-donate{font-size:9px;letter-spacing:0;padding-left:5px;padding-right:5px}}
+@media (max-width:860px){.top-soc{display:none}}
+@media (max-width:440px){.lang{padding:0 0 0 2px}.lang select{padding:8px 0;max-width:74px}html[lang="vi"] .brand-office,html[lang="ru"] .brand-office{font-size:6.4px;line-height:1.1}html[lang="vi"] .brand,html[lang="ru"] .brand{gap:3px;padding:4px 6px 3px}}
+@media (max-width:400px){.lang select{max-width:66px}html[lang="vi"] .top .btn-donate,html[lang="ru"] .top .btn-donate{padding-left:5px;padding-right:5px;font-size:9px;letter-spacing:0}}
+@media (max-width:350px){.lang select{max-width:58px}}
+@media (min-width:441px) and (max-width:1000px){html[lang="ru"] .brand{flex:none}html[lang="ru"] .brand-office{font-size:7px;letter-spacing:.04em}}
 
 /* hero video: small play button in the corner of the photo; the photo turns into the video */
 .hero-photo{transition:clip-path .6s var(--ease),height .6s var(--ease),background .4s}
 .hero-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
-.hero-play{position:absolute;left:clamp(16px,2vw,30px);bottom:clamp(16px,2.4vw,30px);display:inline-flex;align-items:center;gap:9px;border:0;padding:9px 14px 9px 11px;background:rgba(13,27,69,.72);color:#fff;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.02em;transition:background .25s,opacity .3s,visibility .3s}
+.hero-play{position:absolute;left:clamp(16px,2vw,30px);bottom:clamp(16px,2.4vw,30px);display:inline-flex;align-items:center;gap:9px;border:2px solid var(--orange);padding:9px 14px 9px 11px;background:rgba(13,27,69,.72);color:#fff;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.02em;transition:background .25s,opacity .3s,visibility .3s}
 .hero-play svg{width:16px;height:16px;fill:var(--orange);flex:none}
 .hero-play:hover{background:var(--blue)}
 .hero-stop{position:absolute;right:14px;top:14px;width:42px;height:42px;padding:11px;border:0;background:rgba(13,27,69,.72);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
