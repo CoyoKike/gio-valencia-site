@@ -35,7 +35,7 @@ gsap.set('.press-head img', { scale: 1.12 });
 drift('.press-head img', '.press-head', { yPercent: -5 }, { yPercent: 5 });
 all('.press-card').forEach(function(c, i){
   reveal(c, function(d){ return { y: 60 * d, opacity: 0 }; }, { y: 0, opacity: 1 }, wide ? i * 0.12 : 0, c);
-  var im = c.querySelector('img'); gsap.set(im, { scale: 1.16 });
+  var im = c.querySelector('.press-img img'); gsap.set(im, { scale: 1.16 });
   drift(im, c, { yPercent: -7 }, { yPercent: 7 });
 });
 if (document.querySelector('.press-video')) {
